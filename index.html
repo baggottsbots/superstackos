@@ -359,6 +359,37 @@
 </head>
 
 <body class="font-sans">
+<div id="cw-banner"><a class="cw-a" href="https://superstackos.com/cyber-week"><span class="cw-tag">CYBER WEEK</span><span class="cw-msg">App setup $249 (was $2,500) &middot; White Label $199/mo</span><span class="cw-time" id="cw-time">Ends Sunday 11:59 PM ET</span><span class="cw-cta">See the deals &rarr;</span></a></div>
+
+<script>
+(function(){
+var END=Date.UTC(2026,11,7,4,59,0);
+var b=document.getElementById('cw-banner'),t=document.getElementById('cw-time');
+if(!b)return;
+if(Date.now()>=END){b.parentNode.removeChild(b);return;}
+var root=document.documentElement,base=root.style.paddingTop,tracked=[],timer;
+function pad(n){return n<10?'0'+n:''+n}
+function layout(){var H=b.offsetHeight;root.style.paddingTop=H+'px';tracked.forEach(function(x){x.el.style.top=H+'px'})}
+function scan(){
+var H=b.offsetHeight,els=document.querySelectorAll('header,nav,body>*,[class*="nav"],[class*="header"],[id*="nav"],[id*="header"]');
+for(var i=0;i<els.length;i++){var el=els[i];
+if(el===b||b.contains(el)||tracked.some(function(x){return x.el===el}))continue;
+var cs=getComputedStyle(el);
+if((cs.position==='fixed'||cs.position==='sticky')&&parseFloat(cs.top)===0&&el.offsetHeight<=160){tracked.push({el:el,orig:el.style.top});el.style.top=H+'px'}}
+}
+function tick(){
+var d=END-Date.now();
+if(d<=0){clearInterval(timer);b.parentNode.removeChild(b);root.style.paddingTop=base;tracked.forEach(function(x){x.el.style.top=x.orig});return}
+var s=Math.floor(d/1000),dd=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60),ss=s%60;
+t.textContent='Ends in '+(dd>0?dd+'d ':'')+pad(hh)+':'+pad(mm)+':'+pad(ss);
+}
+tick();timer=setInterval(tick,1000);layout();
+function init(){scan();layout()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+window.addEventListener('load',init);
+window.addEventListener('resize',layout);
+})();
+</script>
 
   <!-- ============================================================================ -->
   <!-- NAVBAR: Sticky top navigation with logo, links, and CTA                      -->
@@ -387,8 +418,8 @@
       </ul>
 
       <div class="hidden lg:flex items-center gap-3">
-        <a href="https://platform.superstackos.com/auth" class="text-sm text-gray-300 hover:text-white transition">Log in</a>
-        <a href="https://platform.superstackos.com/auth" class="cta-primary inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-brand-300 transition">Sign up</a>
+        <a href="https://app.superstackos.com/auth" class="text-sm text-gray-300 hover:text-white transition">Log in</a>
+        <a href="https://app.superstackos.com/auth" class="cta-primary inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-brand-300 transition">Sign up</a>
       </div>
 
       <!-- Mobile hamburger -->
@@ -410,8 +441,8 @@
         <li><a href="/shop/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Shop</a></li>
         <li><a href="/team/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Team</a></li>
         <li><a href="/contact/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Contact</a></li>
-        <li><a href="https://platform.superstackos.com/auth" class="block rounded-lg px-3 py-2 hover:bg-white/5">Log in</a></li>
-        <li><a href="https://platform.superstackos.com/auth" class="mt-2 block rounded-lg bg-white px-3 py-2 text-center font-semibold text-ink">Sign up</a></li>
+        <li><a href="https://app.superstackos.com/auth" class="block rounded-lg px-3 py-2 hover:bg-white/5">Log in</a></li>
+        <li><a href="https://app.superstackos.com/auth" class="mt-2 block rounded-lg bg-white px-3 py-2 text-center font-semibold text-ink">Sign up</a></li>
       </ul>
     </div>
   </header>
@@ -444,7 +475,7 @@
           </p>
 
           <div class="hero-ctas mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
-            <a href="https://platform.superstackos.com/auth" class="cta-primary w-full sm:w-auto inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-7 py-3.5 text-base font-bold text-ink shadow-lg shadow-brand-600/30 hover:brightness-110 transition">
+            <a href="https://app.superstackos.com/auth" class="cta-primary w-full sm:w-auto inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-7 py-3.5 text-base font-bold text-ink shadow-lg shadow-brand-600/30 hover:brightness-110 transition">
               Start running on SuperStack OS
             </a>
             <a href="#how-it-works" class="cta-secondary w-full sm:w-auto inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-7 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition">
@@ -1029,7 +1060,7 @@
         </div>
         <div class="reveal mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
           <p class="text-sm text-gray-400">From a simple conversation to an intelligent customer journey.</p>
-          <a href="https://platform.superstackos.com/auth" class="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-3 text-sm font-bold text-ink hover:brightness-110 transition">Build your first flow <span class="ml-2" aria-hidden="true">→</span></a>
+          <a href="https://app.superstackos.com/auth" class="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-3 text-sm font-bold text-ink hover:brightness-110 transition">Build your first flow <span class="ml-2" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -1367,7 +1398,7 @@
 
         <div class="reveal mt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-2xl glass px-6 py-5">
           <p class="text-sm sm:text-base text-gray-300"><span class="font-bold text-white">Don't see your tool?</span> Connect anything with Webhooks, Custom Functions or any MCP server.</p>
-          <a href="https://platform.superstackos.com/auth" class="shrink-0 inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-bold text-white hover:border-brand-400/60 hover:bg-white/10 transition">Start connecting <span class="ml-2" aria-hidden="true">→</span></a>
+          <a href="https://app.superstackos.com/auth" class="shrink-0 inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-bold text-white hover:border-brand-400/60 hover:bg-white/10 transition">Start connecting <span class="ml-2" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -1522,7 +1553,7 @@
               <li class="flex gap-2"><span class="text-volt-400">✓</span> Stripe commerce</li>
 
             </ul>
-            <a href="https://platform.superstackos.com/auth" class="plan-btn mt-8 block w-full text-center rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 font-semibold text-white hover:bg-white/10 transition">
+            <a href="https://app.superstackos.com/auth" class="plan-btn mt-8 block w-full text-center rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 font-semibold text-white hover:bg-white/10 transition">
               Get Basic
             </a>
           </article>
@@ -1541,7 +1572,7 @@
                 <li class="flex gap-2"><span class="text-volt-400">✓</span> Loyalty program &amp; e-commerce</li>
                 <li class="flex gap-2"><span class="text-volt-400">✓</span> AI Content Generator for copy, images, voice, music, video, and editing</li>
               </ul>
-              <a href="https://platform.superstackos.com/auth" class="plan-btn mt-8 block w-full text-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-5 py-3.5 font-bold text-ink hover:brightness-110 transition shadow-lg shadow-brand-600/30">
+              <a href="https://app.superstackos.com/auth" class="plan-btn mt-8 block w-full text-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-5 py-3.5 font-bold text-ink hover:brightness-110 transition shadow-lg shadow-brand-600/30">
                 Get PRO
               </a>
             </div>
@@ -1560,14 +1591,14 @@
               <li class="flex gap-2"><span class="text-volt-400">✓</span> Snapshot templates &amp; cloning</li>
               <li class="flex gap-2"><span class="text-volt-400">✓</span> Priority support &amp; onboarding</li>
             </ul>
-            <a href="https://platform.superstackos.com/auth" class="plan-btn mt-8 block w-full text-center rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 font-semibold text-white hover:bg-white/10 transition">
+            <a href="https://app.superstackos.com/auth" class="plan-btn mt-8 block w-full text-center rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 font-semibold text-white hover:bg-white/10 transition">
               Get White-Label
             </a>
             <a href="/blog/white-label-mcp-connector/" class="mt-3 block text-center text-xs text-brand-300 hover:text-white transition">Learn about the white label MCP connector</a>
           </article>
         </div>
 
-        <p class="reveal mt-8 text-center text-xs text-gray-500">Already have an account? <a href="https://platform.superstackos.com/auth" class="text-brand-300 hover:text-white transition">Log in</a>. Cancel anytime. Prices in USD.</p>
+        <p class="reveal mt-8 text-center text-xs text-gray-500">Already have an account? <a href="https://app.superstackos.com/auth" class="text-brand-300 hover:text-white transition">Log in</a>. Cancel anytime. Prices in USD.</p>
       </div>
     </section>
 
@@ -1763,7 +1794,7 @@
         <p class="mt-2 text-sm leading-relaxed text-gray-400">Share loyalty updates, timely offers and membership news through wallet passes connected to your customer journeys.</p>
       </div>
       <p class="mt-4 text-xs leading-relaxed text-gray-500">This notification is a demo. Delivery depends on the wallet provider, supported pass updates and the customer's notification settings.</p>
-      <a href="https://platform.superstackos.com/auth" class="mt-7 inline-flex w-full items-center justify-center rounded-xl bg-gradient-to-r from-[#22D3EE] to-[#0EA5E9] px-6 py-3.5 font-bold text-ink hover:brightness-110 transition">Start connecting with customers</a>
+      <a href="https://app.superstackos.com/auth" class="mt-7 inline-flex w-full items-center justify-center rounded-xl bg-gradient-to-r from-[#22D3EE] to-[#0EA5E9] px-6 py-3.5 font-bold text-ink hover:brightness-110 transition">Start connecting with customers</a>
     </div>
   </dialog>
   <script>
