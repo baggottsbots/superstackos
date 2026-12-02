@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/shop/</loc>
+    <lastmod>2026-12-02T05:51:34.948Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/compare/bland-ai-alternative/</loc>
     <lastmod>2026-12-02T05:51:26.327Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -298,11 +303,6 @@
   <url>
     <loc>https://superstackos.com/team/</loc>
     <lastmod>2026-12-02T05:02:56.467Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/shop/</loc>
-    <lastmod>2026-12-02T05:02:55.810Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
