@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/compare/</loc>
+    <lastmod>2026-12-02T05:49:41.645Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/blog/white-label-mcp-connector/</loc>
     <lastmod>2026-12-02T05:49:18.518Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -53,11 +58,6 @@
   <url>
     <loc>https://superstackos.com/compare/trello-alternative/</loc>
     <lastmod>2026-12-02T05:03:34.389Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/</loc>
-    <lastmod>2026-12-02T05:03:33.900Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
