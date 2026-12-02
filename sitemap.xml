@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/blog/white-label-ai-platform-for-agencies/</loc>
+    <lastmod>2026-12-02T06:06:35.608Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/blog/white-label-mcp-connector/</loc>
     <lastmod>2026-12-02T06:06:16.415Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -293,11 +298,6 @@
   <url>
     <loc>https://superstackos.com/</loc>
     <lastmod>2026-12-02T05:51:17.801Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/white-label-ai-platform-for-agencies/</loc>
-    <lastmod>2026-12-02T05:48:52.525Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
