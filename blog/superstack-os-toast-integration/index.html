@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <link rel="canonical" href="https://superstackos.com/blog/superstack-os-toast-integration/">
+  <link rel="icon" href="https://paymegpt.com/objects/quick-uploads/2/d13163889f1ec1fb.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Toast Restaurant MCP: AI Chatbots and Agents with Toast Integration","description":"SuperStack OS now has Toast built into its MCP. Owner sales insights in ChatGPT, AI agents that answer with live Toast menus and prices, and a new edge for white label partners.","image":"https://paymegpt.com/objects/quick-uploads/2/9aeb4d8e57264b7c.jpg","datePublished":"2026-12-02","author":{"@type":"Organization","name":"SuperStack OS"},"publisher":{"@type":"Organization","name":"SuperStack OS","logo":{"@type":"ImageObject","url":"https://paymegpt.com/objects/quick-uploads/2/d13163889f1ec1fb.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Toast Restaurant MCP?","acceptedAnswer":{"@type":"Answer","text":"It is the Toast integration inside the SuperStack OS MCP connector. It gives ChatGPT and your AI chatbots and agents read access to your Toast menus, listed prices and sales reports, restaurant by restaurant."}},{"@type":"Question","name":"Do I need a second connector to use Toast in ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"No. Toast runs through your existing SuperStack OS MCP connection. There is no separate Toast connector or token to manage."}},{"@type":"Question","name":"Do my AI agents answer with live Toast menus and prices?","acceptedAnswer":{"@type":"Answer","text":"Yes. A connected agent fetches the permitted Toast menu and listed prices on demand, at the moment a guest asks, on webchat, Messenger-style channels, phone, web voice, SMS and WhatsApp."}},{"@type":"Question","name":"Can I run several restaurant concepts from one account?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each agent has its own Toast access mode and its own saved locations, so every concept only answers from its own restaurants."}},{"@type":"Question","name":"Can white label partners offer the Toast integration to restaurant clients?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each agent can use its own Toast connection with separate credentials, which keeps every restaurant client's data separate."}},{"@type":"Question","name":"Can the integration place or refund Toast orders?","acceptedAnswer":{"@type":"Answer","text":"No. Toast data is read-only in SuperStack OS. It does not place, change, cancel or refund orders, and it does not write back to Toast."}}]}</script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          ink: { DEFAULT: '#07070d', 900: '#0b0b14', 800: '#111120', 700: '#181829', 600: '#22223a' },
+          brand: { 300: '#c4b5fd', 400: '#a78bfa', 500: '#8b5cf6', 600: '#7c3aed' },
+          volt: { 300: '#67e8f9', 400: '#22d3ee', 500: '#06b6d4' }
+        },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] }
+      } }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+
+<!-- SEO Meta Tags -->
+<title>Toast Restaurant MCP: AI Chatbots and Agents with Toast Integration | SuperStack OS</title>
+<meta name="description" content="The Toast Restaurant MCP from SuperStack OS: AI chatbots and agents with Toast integration that answer with live Toast menus and prices, plus owner sales reports in ChatGPT." />
+<meta name="keywords" content="Toast Restaurant MCP" />
+<meta property="og:title" content="Toast Restaurant MCP: AI Chatbots and Agents with Toast Integration" />
+<meta property="og:description" content="AI chatbots and agents that answer with live Toast menus and prices. Owner sales reports in ChatGPT. Built into SuperStack OS. Free playbook inside." />
+<meta property="og:image" content="https://paymegpt.com/objects/quick-uploads/2/9aeb4d8e57264b7c.jpg" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://superstackos.com/blog/superstack-os-toast-integration/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Toast Restaurant MCP: AI Chatbots and Agents with Toast Integration" />
+<meta name="twitter:description" content="AI chatbots and agents that answer with live Toast menus and prices. Owner sales reports in ChatGPT. Built into SuperStack OS. Free playbook inside." />
+<meta name="twitter:image" content="https://paymegpt.com/objects/quick-uploads/2/9aeb4d8e57264b7c.jpg" />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-mx677ybe-aszly";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://paymegpt.com/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=10190');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='APCiQCu3aM';
+  var apiBase='https://paymegpt.com';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='APCiQCu3aM';
+  var apiBase='https://paymegpt.com';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="font-sans">
+
+  <!-- ===== NAVBAR (identical on every page) ===== -->
+  <header data-section="navbar" class="navbar fixed top-0 inset-x-0 z-50 border-b border-white/5 bg-ink/70 backdrop-blur-xl">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Primary">
+      <a href="/" class="flex items-center gap-2.5 font-extrabold tracking-tight text-white">
+        <img src="https://paymegpt.com/objects/quick-uploads/2/d13163889f1ec1fb.png" alt="SuperStack OS" class="h-8 w-8">
+        <span>SuperStack <span class="text-brand-400">OS</span></span>
+      </a>
+      <ul class="hidden lg:flex items-center gap-7 text-sm text-gray-300">
+        <li><a href="/#features" class="hover:text-white transition">Platform</a></li>
+        <li><a href="/#how-it-works" class="hover:text-white transition">MCP</a></li>
+        <li class="has-dd relative"><a href="/compare/" class="hover:text-white transition inline-flex items-center gap-1 py-5" aria-haspopup="true">Compare <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></a><div class="dd absolute left-1/2 -translate-x-1/2 top-full w-[720px] rounded-2xl border border-white/10 bg-ink-900 p-5 shadow-2xl"><div class="grid grid-cols-3 gap-x-6 gap-y-4 text-sm"><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Automation and AI agents</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/n8n-alternative/" class="hover:text-white">vs n8n</a></li><li><a href="/compare/zapier-alternative/" class="hover:text-white">vs Zapier</a></li><li><a href="/compare/make-alternative/" class="hover:text-white">vs Make</a></li><li><a href="/compare/lindy-alternative/" class="hover:text-white">vs Lindy</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Chatbots and DMs</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/manychat-alternative/" class="hover:text-white">vs ManyChat</a></li><li><a href="/compare/botpress-alternative/" class="hover:text-white">vs Botpress</a></li><li><a href="/compare/voiceflow-alternative/" class="hover:text-white">vs Voiceflow</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">AI voice agents</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/retell-ai-alternative/" class="hover:text-white">vs Retell AI</a></li><li><a href="/compare/vapi-alternative/" class="hover:text-white">vs Vapi</a></li><li><a href="/compare/bland-ai-alternative/" class="hover:text-white">vs Bland AI</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">CRM and all in one</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/gohighlevel-alternative/" class="hover:text-white">vs GoHighLevel</a></li><li><a href="/compare/hubspot-alternative/" class="hover:text-white">vs HubSpot</a></li><li><a href="/compare/clickfunnels-alternative/" class="hover:text-white">vs ClickFunnels</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Email and social</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/mailchimp-alternative/" class="hover:text-white">vs Mailchimp</a></li><li><a href="/compare/klaviyo-alternative/" class="hover:text-white">vs Klaviyo</a></li><li><a href="/compare/hootsuite-alternative/" class="hover:text-white">vs Hootsuite</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Websites, forms and booking</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/wordpress-alternative/" class="hover:text-white">vs WordPress</a></li><li><a href="/compare/wix-alternative/" class="hover:text-white">vs Wix</a></li><li><a href="/compare/typeform-alternative/" class="hover:text-white">vs Typeform</a></li><li><a href="/compare/calendly-alternative/" class="hover:text-white">vs Calendly</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Wallet passes</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/passentry-alternative/" class="hover:text-white">vs PassEntry</a></li><li><a href="/compare/passcreator-alternative/" class="hover:text-white">vs Passcreator</a></li><li><a href="/compare/walletpassbuilder-alternative/" class="hover:text-white">vs WalletPassBuilder</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Project management</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/trello-alternative/" class="hover:text-white">vs Trello</a></li><li><a href="/compare/monday-alternative/" class="hover:text-white">vs monday.com</a></li></ul></div></div><a href="/compare/" class="mt-5 block rounded-lg bg-white/5 px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-white/10">See all 40+ comparisons</a></div></li>
+        <li><a href="/#pricing" class="hover:text-white transition">Pricing</a></li>
+        <li><a href="/#testimonials" class="hover:text-white transition">Customers</a></li>
+        <li><a href="/#faq" class="hover:text-white transition">FAQ</a></li>
+        <li><a href="/blog/" class="text-white font-semibold" aria-current="page">Blog</a></li>
+        <li><a href="/shop/" class="hover:text-white transition">Shop</a></li>
+        <li><a href="/team/" class="hover:text-white transition">Team</a></li>
+        <li><a href="/contact/" class="hover:text-white transition">Contact</a></li>
+      </ul>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="https://platform.superstackos.com/auth" class="text-sm text-gray-300 hover:text-white transition">Log in</a>
+        <a href="https://platform.superstackos.com/auth" class="cta-primary inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-brand-300 transition">Sign up</a>
+      </div>
+      <button id="nav-toggle" class="nav-menu-toggle lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-white" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="border-t border-white/5 bg-ink-900 px-4 py-4">
+      <ul class="flex flex-col gap-3 text-gray-200">
+        <li><a href="/#features" class="block rounded-lg px-3 py-2 hover:bg-white/5">Platform</a></li>
+        <li><a href="/#how-it-works" class="block rounded-lg px-3 py-2 hover:bg-white/5">MCP</a></li>
+        <li><details><summary class="flex cursor-pointer items-center justify-between rounded-lg px-3 py-2 hover:bg-white/5">Compare <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><div class="px-3 pt-3 pb-1 text-sm"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Automation and AI agents</p><ul class="mt-1 mb-3"><li><a href="/compare/n8n-alternative/" class="block py-1.5">vs n8n</a></li><li><a href="/compare/zapier-alternative/" class="block py-1.5">vs Zapier</a></li><li><a href="/compare/make-alternative/" class="block py-1.5">vs Make</a></li><li><a href="/compare/lindy-alternative/" class="block py-1.5">vs Lindy</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Chatbots and DMs</p><ul class="mt-1 mb-3"><li><a href="/compare/manychat-alternative/" class="block py-1.5">vs ManyChat</a></li><li><a href="/compare/botpress-alternative/" class="block py-1.5">vs Botpress</a></li><li><a href="/compare/voiceflow-alternative/" class="block py-1.5">vs Voiceflow</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">AI voice agents</p><ul class="mt-1 mb-3"><li><a href="/compare/retell-ai-alternative/" class="block py-1.5">vs Retell AI</a></li><li><a href="/compare/vapi-alternative/" class="block py-1.5">vs Vapi</a></li><li><a href="/compare/bland-ai-alternative/" class="block py-1.5">vs Bland AI</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">CRM and all in one</p><ul class="mt-1 mb-3"><li><a href="/compare/gohighlevel-alternative/" class="block py-1.5">vs GoHighLevel</a></li><li><a href="/compare/hubspot-alternative/" class="block py-1.5">vs HubSpot</a></li><li><a href="/compare/clickfunnels-alternative/" class="block py-1.5">vs ClickFunnels</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Email and social</p><ul class="mt-1 mb-3"><li><a href="/compare/mailchimp-alternative/" class="block py-1.5">vs Mailchimp</a></li><li><a href="/compare/klaviyo-alternative/" class="block py-1.5">vs Klaviyo</a></li><li><a href="/compare/hootsuite-alternative/" class="block py-1.5">vs Hootsuite</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Websites, forms and booking</p><ul class="mt-1 mb-3"><li><a href="/compare/wordpress-alternative/" class="block py-1.5">vs WordPress</a></li><li><a href="/compare/wix-alternative/" class="block py-1.5">vs Wix</a></li><li><a href="/compare/typeform-alternative/" class="block py-1.5">vs Typeform</a></li><li><a href="/compare/calendly-alternative/" class="block py-1.5">vs Calendly</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Wallet passes</p><ul class="mt-1 mb-3"><li><a href="/compare/passentry-alternative/" class="block py-1.5">vs PassEntry</a></li><li><a href="/compare/passcreator-alternative/" class="block py-1.5">vs Passcreator</a></li><li><a href="/compare/walletpassbuilder-alternative/" class="block py-1.5">vs WalletPassBuilder</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Project management</p><ul class="mt-1 mb-3"><li><a href="/compare/trello-alternative/" class="block py-1.5">vs Trello</a></li><li><a href="/compare/monday-alternative/" class="block py-1.5">vs monday.com</a></li></ul><a href="/compare/" class="block py-1.5 font-semibold text-brand-300">See all 40+ comparisons</a></div></details></li>
+        <li><a href="/#pricing" class="block rounded-lg px-3 py-2 hover:bg-white/5">Pricing</a></li>
+        <li><a href="/#testimonials" class="block rounded-lg px-3 py-2 hover:bg-white/5">Customers</a></li>
+        <li><a href="/#faq" class="block rounded-lg px-3 py-2 hover:bg-white/5">FAQ</a></li>
+        <li><a href="/blog/" class="block rounded-lg px-3 py-2 bg-white/5 font-semibold text-white">Blog</a></li>
+        <li><a href="/shop/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Shop</a></li>
+        <li><a href="/team/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Team</a></li>
+        <li><a href="/contact/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Contact</a></li>
+        <li><a href="https://platform.superstackos.com/auth" class="block rounded-lg px-3 py-2 hover:bg-white/5">Log in</a></li>
+        <li><a href="https://platform.superstackos.com/auth" class="mt-2 block rounded-lg bg-white px-3 py-2 text-center font-semibold text-ink">Sign up</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <section data-section="article-header" class="relative overflow-hidden grid-bg pt-32 pb-10 sm:pt-40">
+      <div class="orb bg-brand-600 h-[380px] w-[380px] -top-32 -left-24"></div>
+      <div class="orb bg-volt-500 h-[300px] w-[300px] top-24 -right-24"></div>
+      <div class="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <nav class="text-xs text-gray-500" aria-label="Breadcrumb">
+          <a href="/" class="hover:text-white">Home</a> <span aria-hidden="true">/</span> <a href="/blog/" class="hover:text-white">Blog</a> <span aria-hidden="true">/</span> <span class="text-gray-400">Integrations</span>
+        </nav>
+        <p class="mt-6 text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">New integration</p>
+        <h1 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-[1.1]">SuperStack OS + Toast: <span class="text-gradient">The Toast Restaurant MCP for AI Chatbots and Agents</span></h1>
+        <p class="mt-5 text-lg text-gray-400 leading-relaxed">Owner insights in ChatGPT. AI agents that answer with live Toast menus and prices. New guests turned into follow-ups. One platform, one connection, built in.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-gray-500">
+          <span>By SuperStack OS Team</span><span aria-hidden="true">•</span><time datetime="2026-12-02">Dec 2, 2026</time><span aria-hidden="true">•</span><span>8 min read</span>
+        </div>
+        <div class="mt-7">
+          <a href="#playbook" class="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-3 font-bold text-ink hover:brightness-110 transition">Get the free playbook PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="article-cover" class="pb-4">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <img src="https://paymegpt.com/objects/quick-uploads/2/9aeb4d8e57264b7c.jpg" alt="New integration: SuperStack OS and Toast, with full MCP capabilities for restaurants" width="1600" height="900" class="w-full h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20">
+      </div>
+    </section>
+
+    <article data-section="article-body" class="pb-12 pt-6">
+      <div class="prose-ss mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <p><strong>Toast is now built into SuperStack OS, and into the SuperStack OS MCP.</strong> That makes SuperStack OS the first all-in-one AI business operating system to put real Toast restaurant data inside its own MCP connector: the same connection that already runs your agents, CRM, campaigns, voice and wallet passes.</p>
+        <p>Toast holds the restaurant's information. SuperStack OS puts it to work. Owners get answers from their own sales data in plain English. Guests get agents that know tonight's menu and what things cost. And nobody re-types a menu into a chatbot ever again.</p>
+        <p>You are partners in this platform, not just customers, so here is everything it does, from the back office to the front of house.</p>
+
+        <h2>What is the Toast Restaurant MCP?</h2>
+        <p>The Toast Restaurant MCP is the Toast integration built into the SuperStack OS MCP connector. It lets AI assistants like ChatGPT, and your own AI chatbots and voice agents, read your Toast POS menus, listed prices and sales reports, with access controlled restaurant by restaurant.</p>
+        <p>If you have been searching for an AI chatbot with Toast integration, or AI agents that connect to Toast POS without a custom build, this is it.</p>
+
+        <h2>One integration, two very different audiences</h2>
+        <ul>
+          <li><strong>Your internal team</strong> asks an authorized AI assistant about sales, orders, items and customer history, across one restaurant or all of them.</li>
+          <li><strong>Your guests</strong> ask a connected agent about the menu and listed prices, and get restaurant-specific answers instead of a generic guess.</li>
+        </ul>
+        <p>The two never mix. Connecting a restaurant does not expose its sales reports or customer lists to the people chatting with the bot.</p>
+
+        <h2>Internal admin: run the meeting, not a spreadsheet scavenger hunt</h2>
+        <figure class="not-prose" style="margin:1.4rem 0 1.8rem"><img src="https://paymegpt.com/objects/quick-uploads/2/f40f9343af3d5502.jpg" alt="SuperStack OS Toast Restaurant MCP for internal admin: owner-level Toast sales reporting through your existing MCP connection, with example prompts and an owner report chart" width="1080" height="1080" loading="lazy" class="mx-auto w-full max-w-xl h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20"></figure>
+        <p>If ChatGPT is already connected to SuperStack OS, you are ready. Toast runs through your existing MCP connection and your existing token. No second connector. No extra setup inside your AI assistant. Just ask:</p>
+
+        <div class="not-prose">
+          <div class="ask"><span class="tag">Owner asks</span><p class="q">"Which of my agents have Toast connected, and which locations can each one use?"</p><p class="a">You get discovery and connection status for every connected agent.</p></div>
+          <div class="ask"><span class="tag">Owner asks</span><p class="q">"Compare my two downtown restaurants for the week of November 23. Keep currencies separate."</p><p class="a">You get fresh reports for those agents and dates, with shared locations counted once.</p></div>
+          <div class="ask"><span class="tag">Owner asks</span><p class="q">"Use the last saved report. Which items had the most units ordered?"</p><p class="a">You get item quantities and net item sales from the saved report, with coverage dates.</p></div>
+          <div class="ask"><span class="tag">Owner asks</span><p class="q">"Show this customer's purchases in the saved reporting period."</p><p class="a">You get owner-only customer history for that location.</p></div>
+        </div>
+
+        <p style="margin-top:1.4rem">Behind those answers is real reporting, not a guess:</p>
+        <ul>
+          <li><strong>Payment totals by currency</strong>, tax and tips included, payment refunds subtracted</li>
+          <li><strong>Net item sales</strong>, separated from tax and tips, item refunds subtracted</li>
+          <li><strong>Orders and paid checks</strong>, so a split check is not counted as a brand new order</li>
+          <li><strong>Item quantities</strong>, to see your strongest sellers</li>
+          <li><strong>Linked and anonymous checks</strong>, to see how many guests are identifiable</li>
+          <li><strong>Customer summaries and history</strong> for the locations you select</li>
+        </ul>
+        <p><strong>Fresh when you ask, saved when you need it.</strong> Pull a report for up to 31 calendar days per request, or reload the last saved report without another fetch. Turn on optional scheduled sync and SuperStack OS refreshes a rolling window every 6 hours.</p>
+
+        <h2>Customer facing: AI chatbots and agents with live Toast menus and prices</h2>
+        <figure class="not-prose" style="margin:1.4rem 0 1.8rem"><img src="https://paymegpt.com/objects/quick-uploads/2/a8e96da517221157.jpg" alt="AI chatbot with Toast integration on SuperStack OS answering guest questions with live Toast menus and listed prices, such as what drinks are on your menu and how much is the ribeye" width="1080" height="1080" loading="lazy" class="mx-auto w-full max-w-xl h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20"></figure>
+        <p>This is the part your guests feel. A connected agent does not rely on a pasted menu that went stale last month. It fetches the permitted Toast menu and listed prices on demand, in real time, at the moment a guest asks. Change the menu in Toast and your agent is already answering with it.</p>
+
+        <div class="not-prose">
+          <div class="ask"><span class="tag">Guest asks</span><p class="q">"What drinks are on your menu?"</p><p class="a">The agent pulls the current menu for that restaurant and answers.</p></div>
+          <div class="ask"><span class="tag">Guest asks</span><p class="q">"How much is the ribeye?"</p><p class="a">The agent replies with the listed price from Toast.</p></div>
+          <div class="ask"><span class="tag">Guest asks</span><p class="q">"Is that the menu for your Main Street location?"</p><p class="a">The agent confirms which location it is answering for.</p></div>
+          <div class="ask"><span class="tag">Returning guest asks</span><p class="q">"What did I order last time?"</p><p class="a">Over verified SMS or WhatsApp, the agent can share that guest's own purchases on file.</p></div>
+        </div>
+
+        <p style="margin-top:1.4rem">Menu and price answers work everywhere your agent does:</p>
+        <ul>
+          <li>Webchat and Messenger-style channels</li>
+          <li>Phone and web voice agents</li>
+          <li>SMS and WhatsApp</li>
+        </ul>
+        <p>No sales report, sync or wallet program is needed first. Save a location to the agent and the menu is live. Private purchase history stays locked to verified SMS and WhatsApp with identity checks, and it is never exposed on webchat or phone.</p>
+        <div class="callout"><p><strong>A menu-aware agent, not a confident guesser.</strong> Agents share listed prices, not final totals, and they hand off to your staff on stock, ingredients and allergens instead of guessing.</p></div>
+
+        <h2>Five restaurants? Five identities. No menu mix-ups.</h2>
+        <p>A taco spot should never answer from the steakhouse menu just because the same owner runs both. So access is set agent by agent. Each agent has its own Toast access mode, saved locations, cached reports, contacts and reward rules.</p>
+        <ul>
+          <li><strong>Disabled:</strong> the agent has no Toast access. Nothing is inherited silently.</li>
+          <li><strong>Account default:</strong> the agent uses your account connection, limited to the locations you explicitly select for it.</li>
+          <li><strong>Own Toast connection:</strong> the agent uses separate credentials and locations for that concept.</li>
+        </ul>
+        <p>The owner gets the wide view: ask for a report across selected agents or all of them, up to 50 agents in a single request, with shared locations counted once. Each guest agent stays inside its own restaurant.</p>
+
+        <h2>Turn new Toast guests into follow-ups</h2>
+        <figure class="not-prose" style="margin:1.4rem 0 1.8rem"><img src="https://paymegpt.com/objects/quick-uploads/2/8555d38d0f30cc47.jpg" alt="SuperStack OS and Toast automated follow-ups: Toast guests become contacts with purchase history and a welcome, offer and bring them back follow-up sequence, with no duplicates and opt-outs respected" width="1080" height="1080" loading="lazy" class="mx-auto w-full max-w-xl h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20"></figure>
+        <p>Here is where it starts paying for itself. Turn on automatic contacts for an agent and eligible Toast guests become real SuperStack OS contacts, matched by email or phone, with purchase history that builds over time.</p>
+        <ul>
+          <li><strong>No duplicates.</strong> Repeat imports update the same check instead of adding it again.</li>
+          <li><strong>Campaigns on your terms.</strong> Flip a separate switch to enroll eligible new contacts into the sequence you choose. Repeat syncs never enroll the same person twice.</li>
+          <li><strong>Opt-outs respected.</strong> Imports start opted out by default, existing opt-outs are never overwritten, emails carry an unsubscribe link and SMS STOP just works.</li>
+          <li><strong>Real context for your team.</strong> Enrich contacts with spend, order count, last purchase date and average order value for the covered period.</li>
+          <li><strong>Purchase triggers.</strong> Optionally fire a Toast purchase trigger into your flows when linked guests order again.</li>
+        </ul>
+
+        <h2>Make purchases count toward your own points</h2>
+        <p>Running a points program on SuperStack OS wallet passes for Apple Wallet and Google Wallet? Eligible Toast purchases can now earn points for enrolled members. You choose the program, the earning rate (1 to 100 points per currency unit) and exactly which menu items qualify, up to 200 of them. You preview the points before anything goes live.</p>
+      </div>
+    </article>
+
+    <!-- ===== LEAD MAGNET ===== -->
+    <section id="playbook" data-section="lead-magnet" class="relative py-6 scroll-mt-24">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl p-[1px] bg-gradient-to-r from-brand-500 via-volt-400 to-brand-500">
+          <div class="rounded-3xl bg-ink-900 grid-bg p-6 sm:p-10">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-10 items-center">
+              <div class="md:col-span-2">
+                <img src="https://paymegpt.com/objects/quick-uploads/2/364d86add0bfc24c.jpg" alt="Your Toast Advantage: SuperStack OS and Toast, for SuperStack users and partners" width="1080" height="1350" loading="lazy" class="mx-auto w-full max-w-xs md:max-w-none h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20">
+              </div>
+              <div class="md:col-span-3">
+                <p class="text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">Free download</p>
+                <h2 class="mt-2 text-2xl sm:text-3xl font-black tracking-tight text-white">Get <span class="text-gradient">The Restaurant Integration Playbook</span></h2>
+                <p class="mt-3 text-gray-400 leading-relaxed">The full 14 page guide: owner reporting, example prompts, guest agents, per-restaurant access, automatic contacts, campaigns, wallet points and the 8 step activation checklist.</p>
+
+                <form id="lm-form" class="mt-6 space-y-4" novalidate>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="lm-name" class="block text-sm font-semibold text-white mb-1.5">Name</label>
+                      <input id="lm-name" name="name" type="text" autocomplete="name" required placeholder="Your name" class="lm-input">
+                    </div>
+                    <div>
+                      <label for="lm-email" class="block text-sm font-semibold text-white mb-1.5">Email</label>
+                      <input id="lm-email" name="email" type="email" autocomplete="email" required placeholder="you@restaurant.com" class="lm-input">
+                    </div>
+                  </div>
+                  <fieldset>
+                    <legend class="block text-sm font-semibold text-white mb-1.5">Are you a current SuperStack OS user?</legend>
+                    <div class="grid grid-cols-2 gap-3">
+                      <label><input type="radio" name="currentuser" value="Yes" class="sr-only" required><span class="lm-pill">Yes</span></label>
+                      <label><input type="radio" name="currentuser" value="No" class="sr-only"><span class="lm-pill">Not yet</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend class="block text-sm font-semibold text-white mb-1.5">Do you work with restaurants?</legend>
+                    <div class="grid grid-cols-2 gap-3">
+                      <label><input type="radio" name="restaurants" value="Yes" class="sr-only" required><span class="lm-pill">Yes</span></label>
+                      <label><input type="radio" name="restaurants" value="No" class="sr-only"><span class="lm-pill">No</span></label>
+                    </div>
+                  </fieldset>
+                  <p id="lm-error" class="hidden text-sm font-semibold text-red-400" role="alert"></p>
+                  <button id="lm-submit" type="submit" class="w-full inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-3.5 text-base font-bold text-ink hover:brightness-110 transition disabled:opacity-60">Send me the free PDF</button>
+                  <p class="text-xs text-gray-500">We will email you a copy too. No spam, ever.</p>
+                </form>
+
+                <div id="lm-success" class="hidden mt-6" aria-live="polite">
+                  <div class="rounded-2xl border border-volt-400/40 bg-volt-500/10 p-5">
+                    <p class="text-lg font-bold text-white">You are in. Your playbook is unlocked.</p>
+                    <p class="mt-1 text-sm text-gray-300">A copy is also on its way to your inbox.</p>
+                  </div>
+                  <a id="lm-download" href="#" target="_blank" rel="noopener" class="mt-4 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-4 text-base font-bold text-ink hover:brightness-110 transition">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+                    Download the free PDF
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article data-section="article-body-2" class="pb-16 pt-6">
+      <div class="prose-ss mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <h2>White label partners: this is your new edge</h2>
+        <p>If you run your own branded platform on SuperStack OS, restaurants just became one of your strongest markets. You now walk into every pitch with a direct Toast integration under your own brand.</p>
+        <ul>
+          <li><strong>A real answer to "does it work with our POS?"</strong> For restaurants on Toast, the answer is yes, and it is already built.</li>
+          <li><strong>Clean separation per client.</strong> Give each restaurant agent its own Toast connection with its own credentials, so one client's data never touches another's.</li>
+          <li><strong>A full package, not a single feature.</strong> Menu-aware chat and voice agents, owner reporting through MCP, automatic contacts, follow-up campaigns and wallet points, all sold as one offer.</li>
+          <li><strong>Recurring value.</strong> Reporting, follow-ups and loyalty give owners a reason to log in every week and stay subscribed.</li>
+        </ul>
+        <p>New to the model? Start with our guide to the <a href="/blog/white-label-ai-platform-for-agencies/">white label AI platform for agencies</a> and the <a href="/blog/white-label-mcp-connector/">white label MCP connector</a>.</p>
+
+        <h2>Why this beats bolting Toast onto a chatbot builder</h2>
+        <p>Tools like Voiceflow, Botpress and UChat are good at building conversations. But as of December 2026, we could not find a built-in Toast connection listed for any of them. To get there, you would wire up the Toast API yourself, host it, maintain it, and then still go find a CRM, a campaign tool and a loyalty program to connect to it.</p>
+        <p>With SuperStack OS it is one platform:</p>
+        <ul>
+          <li><strong>Direct and built in.</strong> Connect, save locations, done. No custom API project.</li>
+          <li><strong>The data goes somewhere useful.</strong> Toast feeds the same contacts, sequences, pipelines and wallet passes you already run.</li>
+          <li><strong>Owner reporting through MCP.</strong> Your AI assistant can ask Toast questions, not just your chatbot.</li>
+          <li><strong>Per-restaurant access control.</strong> Built for groups, franchises and agencies from day one.</li>
+          <li><strong>White label ready.</strong> Your brand on the whole thing.</li>
+        </ul>
+        <p>See the full breakdowns: <a href="/compare/voiceflow-alternative/">SuperStack OS vs Voiceflow</a> and <a href="/compare/botpress-alternative/">SuperStack OS vs Botpress</a>.</p>
+
+        <h2>Connect. Save. Prove it. Then turn on the extras.</h2>
+        <ol>
+          <li><strong>Confirm access.</strong> Have your Toast API credentials, authorized locations and read permissions ready.</li>
+          <li><strong>Choose the scope.</strong> Set an account default under Settings, Integrations, or connect per agent under Agents, Edit, Toast.</li>
+          <li><strong>Connect and test.</strong> Pick Disabled, Account default or Own Toast connection, then test the connection.</li>
+          <li><strong>Save locations.</strong> Select only the locations for that agent's concept. Saving is what grants menu access.</li>
+          <li><strong>Load the menu.</strong> Use Menu preview, then ask the agent a real menu question.</li>
+          <li><strong>Fetch the first report.</strong> Pick your dates, 31 days or less.</li>
+          <li><strong>Verify from your AI assistant.</strong> Ask for discovery, a fresh report and the last saved report.</li>
+          <li><strong>Turn on the extras one at a time.</strong> Scheduled sync, automatic contacts, enrichment, purchase triggers and wallet points.</li>
+        </ol>
+        <p>The <a href="#playbook">free playbook</a> walks through every step, with a safe first test and a troubleshooting list.</p>
+
+        <h2>Big energy. No made-up capabilities.</h2>
+        <p>The integration is powerful because the access, data and optional effects are explicit. A few things to know going in:</p>
+        <ul>
+          <li><strong>Read-only by design.</strong> SuperStack OS does not place, change, cancel or refund orders, and it does not write back to Toast.</li>
+          <li><strong>Menus are live, purchase follow-ups are synced.</strong> Menus and prices are fetched when asked. Purchase-based contacts and triggers run on the 6 hour sync.</li>
+          <li><strong>It is a sales and guest tool,</strong> not payroll, labor, inventory or accounting.</li>
+          <li><strong>You stay in control.</strong> Every optional effect is its own switch, and nothing sends until you configure it.</li>
+        </ul>
+
+
+        <h2>Frequently asked questions</h2>
+        <div class="space-y-3 not-prose">
+          <details class="glass rounded-xl">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">What is the Toast Restaurant MCP?
+              <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+            <p class="px-5 pb-5 text-gray-400 leading-relaxed">It is the Toast integration inside the SuperStack OS MCP connector. It gives ChatGPT and your AI chatbots and agents read access to your Toast menus, listed prices and sales reports, restaurant by restaurant.</p>
+          </details>
+          <details class="glass rounded-xl">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Do I need a second connector to use Toast in ChatGPT?
+              <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+            <p class="px-5 pb-5 text-gray-400 leading-relaxed">No. Toast runs through your existing SuperStack OS MCP connection. There is no separate Toast connector or token to manage.</p>
+          </details>
+          <details class="glass rounded-xl">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Do my AI agents answer with live Toast menus and prices?
+              <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+            <p class="px-5 pb-5 text-gray-400 leading-relaxed">Yes. A connected agent fetches the permitted Toast menu and listed prices on demand, at the moment a guest asks, on webchat, Messenger-style channels, phone, web voice, SMS and WhatsApp.</p>
+          </details>
+          <details class="glass rounded-xl">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Can I run several restaurant concepts from one account?
+              <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+            <p class="px-5 pb-5 text-gray-400 leading-relaxed">Yes. Each agent has its own Toast access mode and its own saved locations, so every concept only answers from its own restaurants.</p>
+          </details>
+          <details class="glass rounded-xl">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Can white label partners offer the Toast integration to restaurant clients?
+              <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+            <p class="px-5 pb-5 text-gray-400 leading-relaxed">Yes. Each agent can use its own Toast connection with separate credentials, which keeps every restaurant client's data separate.</p>
+          </details>
+          <details class="glass rounded-xl">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Can the integration place or refund Toast orders?
+              <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary>
+            <p class="px-5 pb-5 text-gray-400 leading-relaxed">No. Toast data is read-only in SuperStack OS. It does not place, change, cancel or refund orders, and it does not write back to Toast.</p>
+          </details>
+        </div>
+        <p class="mt-8" style="font-size:.85rem;color:#6b7280">Toast, ChatGPT, Apple Wallet and Google Wallet are trademarks of their respective owners. No certification, sponsorship or endorsement is implied. Product comparisons reflect publicly listed features as of December 2026.</p>
+      </div>
+    </article>
+
+    <section data-section="article-cta" class="relative pb-16">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl p-[1px] bg-gradient-to-r from-brand-500 via-volt-400 to-brand-500">
+          <div class="rounded-3xl bg-ink-900 grid-bg px-6 py-10 sm:px-10 text-center">
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-white">Put your Toast data <span class="text-gradient">to work.</span></h2>
+            <p class="mt-3 text-gray-400">Connect Toast to your agents and your AI assistant from one SuperStack OS account.</p>
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <a href="https://platform.superstackos.com/auth" class="cta-primary w-full sm:w-auto inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-3 font-bold text-ink hover:brightness-110 transition">Start running on SuperStack OS</a>
+              <a href="/contact/" class="cta-secondary w-full sm:w-auto inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-6 py-3 font-semibold text-white hover:bg-white/10 transition">Talk to us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="related" class="border-t border-white/5 bg-ink-900/60 py-14">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-xl font-bold text-white">Keep reading</h2>
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <a href="/blog/what-is-mcp-for-business/" class="glass block rounded-2xl p-6">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">MCP</p>
+            <p class="mt-2 text-lg font-bold text-white">What Is MCP? A Plain-English Guide for Business Owners</p>
+          </a>
+          <a href="/blog/white-label-mcp-connector/" class="glass block rounded-2xl p-6">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">White-Label</p>
+            <p class="mt-2 text-lg font-bold text-white">White Label MCP Connector: Put Your Own Brand Inside ChatGPT, Claude and Grok</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (identical on every page) ===== -->
+  <footer data-section="footer" class="footer-section border-t border-white/5 bg-ink-900 py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+        <div class="md:col-span-2">
+          <a href="/" class="flex items-center gap-2.5 font-extrabold tracking-tight text-white">
+            <img src="https://paymegpt.com/objects/quick-uploads/2/d13163889f1ec1fb.png" alt="SuperStack OS" class="h-8 w-8">
+            <span>SuperStack <span class="text-brand-400">OS</span></span>
+          </a>
+          <p class="mt-4 text-sm text-gray-400 max-w-sm leading-relaxed">The all-in-one AI business operating system. AI agents, automation, CRM, marketing, sales, e-commerce, voice, loyalty and content, connected through native MCP.</p>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-white">Platform</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-400">
+            <li><a href="/#features" class="hover:text-white transition">Features</a></li>
+            <li><a href="/#how-it-works" class="hover:text-white transition">MCP connectivity</a></li>
+            <li><a href="/#pricing" class="hover:text-white transition">Pricing</a></li>
+            <li><a href="/shop/" class="hover:text-white transition">Shop</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-white">Company</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-400">
+            <li><a href="/team/" class="hover:text-white transition">Team</a></li>
+            <li><a href="/blog/" class="hover:text-white transition">Blog</a></li>
+            <li><a href="/contact/" class="hover:text-white transition">Contact</a></li>
+            <li><a href="/#testimonials" class="hover:text-white transition">Customers</a></li>
+            <li><a href="/#faq" class="hover:text-white transition">FAQ</a></li>
+            <li><a href="mailto:admin@SuperStackOS.com" class="hover:text-white transition">Email us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+        <p>&copy; 2026 SuperStack OS. All rights reserved.</p>
+        <p>Built for operators who'd rather run a business than run software.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>;(function(){var b=document.getElementById('nav-toggle'),m=document.getElementById('mobile-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');});});})();</script>
+
+  <script>
+    // ===== LEAD MAGNET: post to flow webhook, then unlock the PDF =====
+    (function () {
+      var HOOK = 'https://paymegpt.com/api/webhooks/flow/10385/4abad5bdb683664d79cad3abb988c2728fd4ea092744d54a57c64c4120c5d7dc';
+      var PDF = 'https://paymegpt.com/objects/quick-uploads/2/7f840df323d6d85c.pdf';
+      var KEY = 'ssos_toast_playbook_unlocked';
+      var form = document.getElementById('lm-form');
+      var ok = document.getElementById('lm-success');
+      var dl = document.getElementById('lm-download');
+      var err = document.getElementById('lm-error');
+      var btn = document.getElementById('lm-submit');
+      if (!form || !ok || !dl) return;
+
+      function unlock() {
+        dl.setAttribute('href', PDF);
+        form.classList.add('hidden');
+        ok.classList.remove('hidden');
+      }
+      function fail(msg) { err.textContent = msg; err.classList.remove('hidden'); }
+
+      try { if (window.localStorage.getItem(KEY) === '1') unlock(); } catch (e) {}
+
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        err.classList.add('hidden');
+        var name = form.elements['name'].value.trim();
+        var email = form.elements['email'].value.trim();
+        var cu = form.querySelector('input[name="currentuser"]:checked');
+        var rs = form.querySelector('input[name="restaurants"]:checked');
+        if (!name) return fail('Please enter your name.');
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('Please enter a valid email address.');
+        if (!cu || !rs) return fail('Please answer both quick questions.');
+
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+        var done = false;
+        function finish() { if (done) return; done = true; try { window.localStorage.setItem(KEY, '1'); } catch (e) {} unlock(); }
+        var timer = setTimeout(finish, 2500);
+        fetch(HOOK, {
+          method: 'POST',
+          keepalive: true,
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contactName: name,
+            contactEmail: email,
+            data: { currentuser: cu.value, restaurants: rs.value, source: 'Toast Integration Blog' }
+          })
+        }).then(function (r) {
+          if (!r.ok) throw new Error('bad status');
+          finish();
+        }).catch(function () {
+          if (done) return;
+          clearTimeout(timer);
+          btn.disabled = false;
+          btn.textContent = 'Send me the free PDF';
+          fail('Something went wrong. Please try again in a moment.');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
