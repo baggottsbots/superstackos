@@ -536,19 +536,23 @@ window.addEventListener('resize',layout);
                   <p class="text-xs text-brand-300 mt-1">View sales ›</p>
                 </div>
                 <div class="col-span-2 lg:col-span-3 rounded-xl border border-white/5 bg-white/[0.03] p-4">
-                  <div class="flex items-center justify-between">
-                    <p class="text-xs text-gray-500">Pipeline velocity</p>
-                    <span class="text-xs text-brand-300">Last 7 days</span>
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <p class="text-xs text-gray-500">Messages</p>
+                      <div class="mt-1 flex items-center gap-2">
+                        <p class="text-xl font-bold text-white">15,305</p>
+                        <span class="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[11px] font-medium text-emerald-400">&uarr; +5.2%</span>
+                      </div>
+                    </div>
+                    <span class="text-xs text-brand-300">Last 30 days</span>
                   </div>
-                  <div class="mt-4 flex h-24 items-end gap-2">
-                    <div class="bar flex-1 rounded-t bg-brand-500/70 h-[45%]"></div>
-                    <div class="bar flex-1 rounded-t bg-brand-500/80 h-[60%]"></div>
-                    <div class="bar flex-1 rounded-t bg-brand-400 h-[52%]"></div>
-                    <div class="bar flex-1 rounded-t bg-volt-500/80 h-[78%]"></div>
-                    <div class="bar flex-1 rounded-t bg-volt-400 h-[66%]"></div>
-                    <div class="bar flex-1 rounded-t bg-volt-400 h-[90%]"></div>
-                    <div class="bar flex-1 rounded-t bg-volt-300 h-[100%]"></div>
+                  <div class="relative mt-3 h-24">
+                    <svg class="absolute inset-0 h-full w-full" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><g stroke="rgba(255,255,255,.08)" stroke-width="1" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"><path d="M0 30H600" vector-effect="non-scaling-stroke"/><path d="M0 60H600" vector-effect="non-scaling-stroke"/><path d="M0 90H600" vector-effect="non-scaling-stroke"/></g><path d="M0 119.5H600" stroke="rgba(255,255,255,.14)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+                    <div class="trend-reveal absolute inset-0">
+                      <svg class="h-full w-full" viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Daily messages over the last 30 days, 15,305 total, up 5.2 percent"><defs><linearGradient id="trendFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".32"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient></defs><path d="M0 66C6.9 71.3 13.8 75.8 20.7 82C27.6 88.2 34.5 99.5 41.4 103C48.3 106.5 55.2 106.5 62.1 106.5C69 106.5 75.9 54 82.8 54C89.7 54 96.5 62.5 103.4 66C110.3 69.5 117.2 75 124.1 75C131 75 137.9 49.5 144.8 49.5C151.7 49.5 158.6 75 165.5 80C172.4 85 179.3 82.6 186.2 86C193.1 89.4 200 105 206.9 105C213.8 105 220.7 55.5 227.6 40C234.5 24.5 241.4 12 248.3 12C255.2 12 262.1 61 269 61C275.9 61 282.8 19 289.7 19C296.6 19 303.4 69.2 310.3 82C317.2 94.9 324.1 96 331 96C337.9 96 344.8 96 351.7 89C358.6 82 365.5 51 372.4 51C379.3 51 386.2 60.7 393.1 65C400 69.3 406.9 76.7 413.8 77C420.7 77.3 427.6 77.1 434.5 77.5C441.4 77.9 448.3 97.5 455.2 98.5C462.1 99.5 469 99.3 475.9 99.5C482.8 99.7 489.7 103.5 496.6 103.5C503.5 103.5 510.3 39 517.2 39C524.1 39 531 42 537.9 42C544.8 42 551.7 31 558.6 31C565.5 31 572.4 47.3 579.3 52C586.2 56.8 593.1 57 600 59.5L600 120L0 120Z" fill="url(#trendFill)"/><path d="M0 66C6.9 71.3 13.8 75.8 20.7 82C27.6 88.2 34.5 99.5 41.4 103C48.3 106.5 55.2 106.5 62.1 106.5C69 106.5 75.9 54 82.8 54C89.7 54 96.5 62.5 103.4 66C110.3 69.5 117.2 75 124.1 75C131 75 137.9 49.5 144.8 49.5C151.7 49.5 158.6 75 165.5 80C172.4 85 179.3 82.6 186.2 86C193.1 89.4 200 105 206.9 105C213.8 105 220.7 55.5 227.6 40C234.5 24.5 241.4 12 248.3 12C255.2 12 262.1 61 269 61C275.9 61 282.8 19 289.7 19C296.6 19 303.4 69.2 310.3 82C317.2 94.9 324.1 96 331 96C337.9 96 344.8 96 351.7 89C358.6 82 365.5 51 372.4 51C379.3 51 386.2 60.7 393.1 65C400 69.3 406.9 76.7 413.8 77C420.7 77.3 427.6 77.1 434.5 77.5C441.4 77.9 448.3 97.5 455.2 98.5C462.1 99.5 469 99.3 475.9 99.5C482.8 99.7 489.7 103.5 496.6 103.5C503.5 103.5 510.3 39 517.2 39C524.1 39 531 42 537.9 42C544.8 42 551.7 31 558.6 31C565.5 31 572.4 47.3 579.3 52C586.2 56.8 593.1 57 600 59.5" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
+                    </div>
                   </div>
+                  <div class="mt-1.5 flex justify-between text-[10px] text-gray-500"><span>Nov 5</span><span>Nov 12</span><span>Nov 20</span><span>Nov 27</span><span>Dec 4</span></div>
                 </div>
                 <div class="alert-card col-span-2 lg:col-span-1 flex items-center gap-3 self-center rounded-2xl border border-white/10 bg-[#1c1c1e]/90 backdrop-blur-xl px-3.5 py-3 shadow-xl shadow-black/60 ring-1 ring-white/5 cursor-pointer" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="push-dialog" aria-label="Learn about wallet pass push notifications">
                   <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#22D3EE] to-[#0EA5E9] shadow-md shadow-cyan-500/30" aria-hidden="true">
