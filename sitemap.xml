@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-06T20:17:36.730Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/blog/12-websites-in-10-days-ai-agents-mcp/</loc>
     <lastmod>2026-12-06T20:16:55.948Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -61,12 +66,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/clickfunnels-alternative/</loc>
+    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
     <lastmod>2026-12-03T17:04:54.887Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
+    <loc>https://superstackos.com/compare/clickfunnels-alternative/</loc>
     <lastmod>2026-12-03T17:04:54.887Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -236,12 +241,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/n8n-alternative/</loc>
+    <loc>https://superstackos.com/compare/lindy-alternative/</loc>
     <lastmod>2026-12-03T17:04:53.036Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/lindy-alternative/</loc>
+    <loc>https://superstackos.com/compare/n8n-alternative/</loc>
     <lastmod>2026-12-03T17:04:53.036Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -283,11 +288,6 @@
   <url>
     <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
     <lastmod>2026-12-03T17:04:52.173Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-03T17:04:51.747Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
