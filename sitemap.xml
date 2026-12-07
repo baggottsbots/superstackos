@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
+    <lastmod>2026-12-07T21:04:10.356Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/cyber-week/</loc>
+    <lastmod>2026-12-07T16:16:57.152Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/ryan-baggott/</loc>
+    <lastmod>2026-12-07T06:00:37.293Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/compare/passcreator-alternative/</loc>
     <lastmod>2026-12-07T05:47:12.724Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -266,11 +281,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/team/ryan-baggott/</loc>
-    <lastmod>2026-12-07T05:35:27.062Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/team/</loc>
     <lastmod>2026-12-07T05:35:11.054Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -323,11 +333,6 @@
   <url>
     <loc>https://superstackos.com/compare/simvoly-alternative/</loc>
     <lastmod>2026-12-07T05:32:50.655Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/cyber-week/</loc>
-    <lastmod>2026-12-07T05:27:08.669Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
