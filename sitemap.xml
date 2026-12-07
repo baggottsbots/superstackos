@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/team/</loc>
+    <lastmod>2026-12-07T05:35:11.054Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/shop/</loc>
     <lastmod>2026-12-07T05:34:54.706Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -81,12 +86,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/beacons-alternative/</loc>
+    <loc>https://superstackos.com/compare/constant-contact-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.969Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/constant-contact-alternative/</loc>
+    <loc>https://superstackos.com/compare/beacons-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.969Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -121,11 +126,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/team/</loc>
-    <lastmod>2026-12-07T05:32:32.581Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/compare/clickfunnels-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.580Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -141,12 +141,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/typeform-alternative/</loc>
+    <loc>https://superstackos.com/compare/later-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.578Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/later-alternative/</loc>
+    <loc>https://superstackos.com/compare/typeform-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.578Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -166,7 +166,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/lindy-alternative/</loc>
+    <loc>https://superstackos.com/compare/activecampaign-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.576Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -176,17 +176,17 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/activecampaign-alternative/</loc>
+    <loc>https://superstackos.com/compare/lindy-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.576Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/jotform-alternative/</loc>
+    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.575Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
+    <loc>https://superstackos.com/compare/jotform-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.575Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
