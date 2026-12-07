@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-07T05:33:43.808Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/contact/</loc>
     <lastmod>2026-12-07T05:33:33.728Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -41,22 +46,22 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/chatfuel-alternative/</loc>
-    <lastmod>2026-12-07T05:32:32.970Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/compare/squarespace-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.970Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/constant-contact-alternative/</loc>
-    <lastmod>2026-12-07T05:32:32.969Z</lastmod>
+    <loc>https://superstackos.com/compare/chatfuel-alternative/</loc>
+    <lastmod>2026-12-07T05:32:32.970Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/beacons-alternative/</loc>
+    <lastmod>2026-12-07T05:32:32.969Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/constant-contact-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.969Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -86,12 +91,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/team/bright-aniekan/</loc>
+    <loc>https://superstackos.com/team/</loc>
     <lastmod>2026-12-07T05:32:32.581Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/team/</loc>
+    <loc>https://superstackos.com/team/bright-aniekan/</loc>
     <lastmod>2026-12-07T05:32:32.581Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -101,17 +106,17 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/kajabi-alternative/</loc>
-    <lastmod>2026-12-07T05:32:32.579Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/blog/white-label-ai-platform-for-agencies/</loc>
     <lastmod>2026-12-07T05:32:32.579Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/passentry-alternative/</loc>
+    <lastmod>2026-12-07T05:32:32.579Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/kajabi-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.579Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -156,22 +161,22 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
-    <lastmod>2026-12-07T05:32:32.575Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/compare/jotform-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.575Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/blog/replace-saas-stack-ai-business-operating-system/</loc>
-    <lastmod>2026-12-07T05:32:32.574Z</lastmod>
+    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
+    <lastmod>2026-12-07T05:32:32.575Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/gohighlevel-alternative/</loc>
+    <lastmod>2026-12-07T05:32:32.574Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/replace-saas-stack-ai-business-operating-system/</loc>
     <lastmod>2026-12-07T05:32:32.574Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -188,11 +193,6 @@
   <url>
     <loc>https://superstackos.com/compare/trello-alternative/</loc>
     <lastmod>2026-12-07T05:32:31.657Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-07T05:32:31.656Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
