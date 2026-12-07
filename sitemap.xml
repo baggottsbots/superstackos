@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/team/jetsury-padilla/</loc>
+    <lastmod>2026-12-07T05:36:04.971Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/team/bright-aniekan/</loc>
     <lastmod>2026-12-07T05:35:54.984Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -161,11 +166,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/team/jetsury-padilla/</loc>
-    <lastmod>2026-12-07T05:32:32.578Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/compare/later-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.578Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -181,7 +181,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
+    <loc>https://superstackos.com/compare/lindy-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.576Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -191,17 +191,17 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/lindy-alternative/</loc>
+    <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
     <lastmod>2026-12-07T05:32:32.576Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
+    <loc>https://superstackos.com/compare/jotform-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.575Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/jotform-alternative/</loc>
+    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
     <lastmod>2026-12-07T05:32:32.575Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
