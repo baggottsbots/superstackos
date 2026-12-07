@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-07T21:04:51.417Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
     <lastmod>2026-12-07T21:04:10.356Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -308,11 +313,6 @@
   <url>
     <loc>https://superstackos.com/blog/white-label-mcp-connector/</loc>
     <lastmod>2026-12-07T05:33:59.669Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-07T05:33:43.808Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
