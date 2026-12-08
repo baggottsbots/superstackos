@@ -1,13 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-07T21:04:51.417Z</lastmod>
+    <loc>https://superstackos.com/compare/simvoly-alternative/</loc>
+    <lastmod>2026-12-08T13:44:58.234Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/contact/</loc>
+    <lastmod>2026-12-08T09:53:31.730Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
-    <lastmod>2026-12-07T21:04:10.356Z</lastmod>
+    <lastmod>2026-12-08T05:59:39.795Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-07T21:04:51.417Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -316,11 +326,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/contact/</loc>
-    <lastmod>2026-12-07T05:33:33.728Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/</loc>
     <lastmod>2026-12-07T05:33:23.193Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -328,11 +333,6 @@
   <url>
     <loc>https://superstackos.com/compare/</loc>
     <lastmod>2026-12-07T05:33:06.812Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/simvoly-alternative/</loc>
-    <lastmod>2026-12-07T05:32:50.655Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
