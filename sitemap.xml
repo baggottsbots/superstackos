@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://superstackos.com/compare/simvoly-alternative/</loc>
-    <lastmod>2026-12-08T13:44:58.234Z</lastmod>
+    <loc>https://superstackos.com/</loc>
+    <lastmod>2026-12-09T14:11:33.557Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/contact/</loc>
-    <lastmod>2026-12-08T09:53:31.730Z</lastmod>
+    <lastmod>2026-12-09T06:02:12.763Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/simvoly-alternative/</loc>
+    <lastmod>2026-12-08T14:15:22.028Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -18,11 +23,6 @@
   <url>
     <loc>https://superstackos.com/blog/</loc>
     <lastmod>2026-12-07T21:04:51.417Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/cyber-week/</loc>
-    <lastmod>2026-12-07T16:16:57.152Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -323,11 +323,6 @@
   <url>
     <loc>https://superstackos.com/blog/white-label-mcp-connector/</loc>
     <lastmod>2026-12-07T05:33:59.669Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/</loc>
-    <lastmod>2026-12-07T05:33:23.193Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
