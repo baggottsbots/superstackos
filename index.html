@@ -359,37 +359,6 @@
 </head>
 
 <body class="font-sans">
-<div id="cw-banner"><a class="cw-a" href="https://superstackos.com/cyber-week"><span class="cw-tag">CYBER WEEK</span><span class="cw-msg">App setup $249 (was $2,500) &middot; White Label $199/mo</span><span class="cw-time" id="cw-time">Ends Sunday 11:59 PM ET</span><span class="cw-cta">See the deals &rarr;</span></a></div>
-
-<script>
-(function(){
-var END=Date.UTC(2026,11,7,4,59,0);
-var b=document.getElementById('cw-banner'),t=document.getElementById('cw-time');
-if(!b)return;
-if(Date.now()>=END){b.parentNode.removeChild(b);return;}
-var root=document.documentElement,base=root.style.paddingTop,tracked=[],timer;
-function pad(n){return n<10?'0'+n:''+n}
-function layout(){var H=b.offsetHeight;root.style.paddingTop=H+'px';tracked.forEach(function(x){x.el.style.top=H+'px'})}
-function scan(){
-var H=b.offsetHeight,els=document.querySelectorAll('header,nav,body>*,[class*="nav"],[class*="header"],[id*="nav"],[id*="header"]');
-for(var i=0;i<els.length;i++){var el=els[i];
-if(el===b||b.contains(el)||tracked.some(function(x){return x.el===el}))continue;
-var cs=getComputedStyle(el);
-if((cs.position==='fixed'||cs.position==='sticky')&&parseFloat(cs.top)===0&&el.offsetHeight<=160){tracked.push({el:el,orig:el.style.top});el.style.top=H+'px'}}
-}
-function tick(){
-var d=END-Date.now();
-if(d<=0){clearInterval(timer);b.parentNode.removeChild(b);root.style.paddingTop=base;tracked.forEach(function(x){x.el.style.top=x.orig});return}
-var s=Math.floor(d/1000),dd=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60),ss=s%60;
-t.textContent='Ends in '+(dd>0?dd+'d ':'')+pad(hh)+':'+pad(mm)+':'+pad(ss);
-}
-tick();timer=setInterval(tick,1000);layout();
-function init(){scan();layout()}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
-window.addEventListener('load',init);
-window.addEventListener('resize',layout);
-})();
-</script>
 
   <!-- ============================================================================ -->
   <!-- NAVBAR: Sticky top navigation with logo, links, and CTA                      -->
