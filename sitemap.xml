@@ -1,18 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://superstackos.com/cyber-week/</loc>
-    <lastmod>2026-12-09T14:34:58.699Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/</loc>
-    <lastmod>2026-12-09T14:11:33.557Z</lastmod>
+    <lastmod>2026-12-15T18:00:22.683Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/contact/</loc>
-    <lastmod>2026-12-09T06:02:12.763Z</lastmod>
+    <lastmod>2026-12-14T19:04:20.621Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/ryan-baggott/</loc>
+    <lastmod>2026-12-14T06:22:44.761Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/</loc>
+    <lastmod>2026-12-12T13:10:50.896Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/wendy-molinares/</loc>
+    <lastmod>2026-12-12T13:10:50.052Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/asta-sonner/</loc>
+    <lastmod>2026-12-12T13:10:48.375Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/jetsury-padilla/</loc>
+    <lastmod>2026-12-12T13:10:47.068Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/bright-aniekan/</loc>
+    <lastmod>2026-12-12T13:10:45.843Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/cyber-week/</loc>
+    <lastmod>2026-12-09T14:34:58.699Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -28,11 +58,6 @@
   <url>
     <loc>https://superstackos.com/blog/</loc>
     <lastmod>2026-12-07T21:04:51.417Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/ryan-baggott/</loc>
-    <lastmod>2026-12-07T06:00:37.293Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -278,31 +303,6 @@
   <url>
     <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
     <lastmod>2026-12-07T05:36:22.090Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/jetsury-padilla/</loc>
-    <lastmod>2026-12-07T05:36:04.971Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/bright-aniekan/</loc>
-    <lastmod>2026-12-07T05:35:54.984Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/asta-sonner/</loc>
-    <lastmod>2026-12-07T05:35:45.522Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/wendy-molinares/</loc>
-    <lastmod>2026-12-07T05:35:36.112Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/</loc>
-    <lastmod>2026-12-07T05:35:11.054Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
