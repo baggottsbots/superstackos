@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <link rel="canonical" href="https://superstackos.com/blog/clover-mcp/">
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Connect to the Clover MCP: Clover POS for AI Agents, ChatGPT, Claude and Grok","description":"Connect to the Clover MCP from SuperStack OS. Give AI agents your Clover menu for calls, comments, DMs and website chat, and talk to your Clover sales data in ChatGPT, Claude and Grok.","image":"https://paymegpt.com/objects/generated-images/2/1797429347180-03224e4c6b339d72.jpg","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://superstackos.com/blog/clover-mcp/","author":{"@type":"Organization","name":"SuperStack OS"},"publisher":{"@type":"Organization","name":"SuperStack OS","logo":{"@type":"ImageObject","url":"https://paymegpt.com/objects/quick-uploads/2/d13163889f1ec1fb.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Clover MCP?","acceptedAnswer":{"@type":"Answer","text":"The Clover MCP is the Clover POS integration built into the SuperStack OS MCP connector. It gives AI agents and AI assistants like ChatGPT, Claude and Grok read access to your Clover inventory, listed prices and payment reports."}},{"@type":"Question","name":"How do I connect Clover to ChatGPT, Claude or Grok?","acceptedAnswer":{"@type":"Answer","text":"Connect Clover inside SuperStack OS with your 13-character Merchant ID and a read-only API token. Your existing SuperStack OS MCP connection in ChatGPT, Claude or Grok can then pull Clover reports for the merchants you own."}},{"@type":"Question","name":"Can an AI phone agent answer Clover menu questions?","acceptedAnswer":{"@type":"Answer","text":"Yes. Customer-facing SuperStack OS agents can answer with your Clover items and listed prices on phone calls, comments, DMs and website chat."}},{"@type":"Question","name":"Do I need a separate Clover connector in my AI assistant?","acceptedAnswer":{"@type":"Answer","text":"No. Clover runs through your existing SuperStack OS MCP connection. There is no second connector to manage."}},{"@type":"Question","name":"Can customers see my Clover sales reports?","acceptedAnswer":{"@type":"Answer","text":"No. Reports, connection settings and contact lists belong to the authenticated owner. Public conversations cannot access restaurant-wide sales reports."}},{"@type":"Question","name":"Can the Clover MCP place or refund orders?","acceptedAnswer":{"@type":"Answer","text":"No. The integration is read-only with respect to Clover."}}]}</script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          ink: { DEFAULT: '#07070d', 900: '#0b0b14', 800: '#111120', 700: '#181829', 600: '#22223a' },
+          brand: { 300: '#c4b5fd', 400: '#a78bfa', 500: '#8b5cf6', 600: '#7c3aed' },
+          volt: { 300: '#67e8f9', 400: '#22d3ee', 500: '#06b6d4' }
+        },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] }
+      } }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+
+<!-- SEO Meta Tags -->
+<title>Connect to the Clover MCP: Clover POS for AI Agents | SuperStack OS</title>
+<meta name="description" content="Connect to the Clover MCP from SuperStack OS. Give AI agents your Clover menu for calls, comments, DMs and website chat, and talk to your Clover sales data in ChatGPT, Claude and Grok." />
+<meta name="keywords" content="Clover MCP" />
+<meta property="og:title" content="Connect to the Clover MCP: Clover POS for AI Agents, ChatGPT, Claude and Grok" />
+<meta property="og:description" content="Customer-facing agents that know your Clover items and prices on every channel. Owner answers from your Clover sales data inside ChatGPT, Claude and Grok." />
+<meta property="og:image" content="https://paymegpt.com/objects/generated-images/2/1797429347180-03224e4c6b339d72.jpg" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://superstackos.com/blog/clover-mcp/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Connect to the Clover MCP: Clover POS for AI Agents, ChatGPT, Claude and Grok" />
+<meta name="twitter:description" content="Customer-facing agents that know your Clover items and prices on every channel. Owner answers from your Clover sales data inside ChatGPT, Claude and Grok. One MCP connection." />
+<meta name="twitter:image" content="https://paymegpt.com/objects/generated-images/2/1797429347180-03224e4c6b339d72.jpg" />
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/blog/clover-mcp/favicon.ico" />
+<link rel="icon" type="image/png" sizes="192x192" href="/blog/clover-mcp/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/blog/clover-mcp/apple-touch-icon.png" />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-8e47b358-3c46-48e1-9c3b-acb26471d8e4";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://paymegpt.com/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=10762');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='g5PjcGgy';
+  var apiBase='https://paymegpt.com';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='g5PjcGgy';
+  var apiBase='https://paymegpt.com';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="font-sans">
+
+  <!-- ===== NAVBAR (identical on every page) ===== -->
+  <header data-section="navbar" class="navbar fixed top-0 inset-x-0 z-50 border-b border-white/5 bg-ink/70 backdrop-blur-xl">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Primary">
+      <a href="/" class="flex items-center gap-2.5 font-extrabold tracking-tight text-white">
+        <img src="https://paymegpt.com/objects/quick-uploads/2/d13163889f1ec1fb.png" alt="SuperStack OS" class="h-8 w-8">
+        <span>SuperStack <span class="text-brand-400">OS</span></span>
+      </a>
+      <ul class="hidden lg:flex items-center gap-7 text-sm text-gray-300">
+        <li><a href="/#features" class="hover:text-white transition">Platform</a></li>
+        <li><a href="/#how-it-works" class="hover:text-white transition">MCP</a></li>
+        <li class="has-dd relative"><a href="/compare/" class="hover:text-white transition inline-flex items-center gap-1 py-5" aria-haspopup="true">Compare <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></a><div class="dd absolute left-1/2 -translate-x-1/2 top-full w-[720px] rounded-2xl border border-white/10 bg-ink-900 p-5 shadow-2xl"><div class="grid grid-cols-3 gap-x-6 gap-y-4 text-sm"><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Automation and AI agents</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/n8n-alternative/" class="hover:text-white">vs n8n</a></li><li><a href="/compare/zapier-alternative/" class="hover:text-white">vs Zapier</a></li><li><a href="/compare/make-alternative/" class="hover:text-white">vs Make</a></li><li><a href="/compare/lindy-alternative/" class="hover:text-white">vs Lindy</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Chatbots and DMs</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/manychat-alternative/" class="hover:text-white">vs ManyChat</a></li><li><a href="/compare/botpress-alternative/" class="hover:text-white">vs Botpress</a></li><li><a href="/compare/voiceflow-alternative/" class="hover:text-white">vs Voiceflow</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">AI voice agents</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/retell-ai-alternative/" class="hover:text-white">vs Retell AI</a></li><li><a href="/compare/vapi-alternative/" class="hover:text-white">vs Vapi</a></li><li><a href="/compare/bland-ai-alternative/" class="hover:text-white">vs Bland AI</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">CRM and all in one</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/gohighlevel-alternative/" class="hover:text-white">vs GoHighLevel</a></li><li><a href="/compare/hubspot-alternative/" class="hover:text-white">vs HubSpot</a></li><li><a href="/compare/clickfunnels-alternative/" class="hover:text-white">vs ClickFunnels</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Email and social</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/mailchimp-alternative/" class="hover:text-white">vs Mailchimp</a></li><li><a href="/compare/klaviyo-alternative/" class="hover:text-white">vs Klaviyo</a></li><li><a href="/compare/hootsuite-alternative/" class="hover:text-white">vs Hootsuite</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Websites, forms and booking</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/wordpress-alternative/" class="hover:text-white">vs WordPress</a></li><li><a href="/compare/wix-alternative/" class="hover:text-white">vs Wix</a></li><li><a href="/compare/simvoly-alternative/" class="hover:text-white">vs Simvoly</a></li><li><a href="/compare/typeform-alternative/" class="hover:text-white">vs Typeform</a></li><li><a href="/compare/calendly-alternative/" class="hover:text-white">vs Calendly</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Wallet passes</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/passentry-alternative/" class="hover:text-white">vs PassEntry</a></li><li><a href="/compare/passcreator-alternative/" class="hover:text-white">vs Passcreator</a></li><li><a href="/compare/walletpassbuilder-alternative/" class="hover:text-white">vs WalletPassBuilder</a></li></ul></div><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Project management</p><ul class="mt-2 space-y-1.5 text-gray-300"><li><a href="/compare/trello-alternative/" class="hover:text-white">vs Trello</a></li><li><a href="/compare/monday-alternative/" class="hover:text-white">vs monday.com</a></li></ul></div></div><a href="/compare/" class="mt-5 block rounded-lg bg-white/5 px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-white/10">See all 40+ comparisons</a></div></li>
+        <li><a href="/#pricing" class="hover:text-white transition">Pricing</a></li>
+        <li><a href="/#testimonials" class="hover:text-white transition">Customers</a></li>
+        <li><a href="/#faq" class="hover:text-white transition">FAQ</a></li>
+        <li><a href="/blog/" class="text-white font-semibold" aria-current="page">Blog</a></li>
+        <li><a href="/shop/" class="hover:text-white transition">Shop</a></li>
+        <li><a href="/team/" class="hover:text-white transition">Team</a></li>
+        <li><a href="/contact/" class="hover:text-white transition">Contact</a></li>
+      </ul>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="https://platform.superstackos.com/auth" class="text-sm text-gray-300 hover:text-white transition">Log in</a>
+        <a href="https://platform.superstackos.com/auth" class="cta-primary inline-flex items-center rounded-lg bg-white px-4 py-2 text-sm font-semibold text-ink hover:bg-brand-300 transition">Sign up</a>
+      </div>
+      <button id="nav-toggle" class="nav-menu-toggle lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-white" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="border-t border-white/5 bg-ink-900 px-4 py-4">
+      <ul class="flex flex-col gap-3 text-gray-200">
+        <li><a href="/#features" class="block rounded-lg px-3 py-2 hover:bg-white/5">Platform</a></li>
+        <li><a href="/#how-it-works" class="block rounded-lg px-3 py-2 hover:bg-white/5">MCP</a></li>
+        <li><details><summary class="flex cursor-pointer items-center justify-between rounded-lg px-3 py-2 hover:bg-white/5">Compare <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><div class="px-3 pt-3 pb-1 text-sm"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Automation and AI agents</p><ul class="mt-1 mb-3"><li><a href="/compare/n8n-alternative/" class="block py-1.5">vs n8n</a></li><li><a href="/compare/zapier-alternative/" class="block py-1.5">vs Zapier</a></li><li><a href="/compare/make-alternative/" class="block py-1.5">vs Make</a></li><li><a href="/compare/lindy-alternative/" class="block py-1.5">vs Lindy</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Chatbots and DMs</p><ul class="mt-1 mb-3"><li><a href="/compare/manychat-alternative/" class="block py-1.5">vs ManyChat</a></li><li><a href="/compare/botpress-alternative/" class="block py-1.5">vs Botpress</a></li><li><a href="/compare/voiceflow-alternative/" class="block py-1.5">vs Voiceflow</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">AI voice agents</p><ul class="mt-1 mb-3"><li><a href="/compare/retell-ai-alternative/" class="block py-1.5">vs Retell AI</a></li><li><a href="/compare/vapi-alternative/" class="block py-1.5">vs Vapi</a></li><li><a href="/compare/bland-ai-alternative/" class="block py-1.5">vs Bland AI</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">CRM and all in one</p><ul class="mt-1 mb-3"><li><a href="/compare/gohighlevel-alternative/" class="block py-1.5">vs GoHighLevel</a></li><li><a href="/compare/hubspot-alternative/" class="block py-1.5">vs HubSpot</a></li><li><a href="/compare/clickfunnels-alternative/" class="block py-1.5">vs ClickFunnels</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Email and social</p><ul class="mt-1 mb-3"><li><a href="/compare/mailchimp-alternative/" class="block py-1.5">vs Mailchimp</a></li><li><a href="/compare/klaviyo-alternative/" class="block py-1.5">vs Klaviyo</a></li><li><a href="/compare/hootsuite-alternative/" class="block py-1.5">vs Hootsuite</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Websites, forms and booking</p><ul class="mt-1 mb-3"><li><a href="/compare/wordpress-alternative/" class="block py-1.5">vs WordPress</a></li><li><a href="/compare/wix-alternative/" class="block py-1.5">vs Wix</a></li><li><a href="/compare/simvoly-alternative/" class="block py-1.5">vs Simvoly</a></li><li><a href="/compare/typeform-alternative/" class="block py-1.5">vs Typeform</a></li><li><a href="/compare/calendly-alternative/" class="block py-1.5">vs Calendly</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Wallet passes</p><ul class="mt-1 mb-3"><li><a href="/compare/passentry-alternative/" class="block py-1.5">vs PassEntry</a></li><li><a href="/compare/passcreator-alternative/" class="block py-1.5">vs Passcreator</a></li><li><a href="/compare/walletpassbuilder-alternative/" class="block py-1.5">vs WalletPassBuilder</a></li></ul><p class="text-xs font-semibold uppercase tracking-[0.18em] text-volt-300">Project management</p><ul class="mt-1 mb-3"><li><a href="/compare/trello-alternative/" class="block py-1.5">vs Trello</a></li><li><a href="/compare/monday-alternative/" class="block py-1.5">vs monday.com</a></li></ul><a href="/compare/" class="block py-1.5 font-semibold text-brand-300">See all 40+ comparisons</a></div></details></li>
+        <li><a href="/#pricing" class="block rounded-lg px-3 py-2 hover:bg-white/5">Pricing</a></li>
+        <li><a href="/#testimonials" class="block rounded-lg px-3 py-2 hover:bg-white/5">Customers</a></li>
+        <li><a href="/#faq" class="block rounded-lg px-3 py-2 hover:bg-white/5">FAQ</a></li>
+        <li><a href="/blog/" class="block rounded-lg px-3 py-2 bg-white/5 font-semibold text-white">Blog</a></li>
+        <li><a href="/shop/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Shop</a></li>
+        <li><a href="/team/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Team</a></li>
+        <li><a href="/contact/" class="block rounded-lg px-3 py-2 hover:bg-white/5">Contact</a></li>
+        <li><a href="https://platform.superstackos.com/auth" class="block rounded-lg px-3 py-2 hover:bg-white/5">Log in</a></li>
+        <li><a href="https://platform.superstackos.com/auth" class="mt-2 block rounded-lg bg-white px-3 py-2 text-center font-semibold text-ink">Sign up</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <section data-section="article-header" class="relative overflow-hidden grid-bg pt-32 pb-10 sm:pt-40">
+      <div class="orb bg-brand-600 h-[380px] w-[380px] -top-32 -left-24"></div>
+      <div class="orb bg-volt-500 h-[300px] w-[300px] top-24 -right-24"></div>
+      <div class="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <nav class="text-xs text-gray-500" aria-label="Breadcrumb">
+          <a href="/" class="hover:text-white">Home</a> <span aria-hidden="true">/</span> <a href="/blog/" class="hover:text-white">Blog</a> <span aria-hidden="true">/</span> <span class="text-gray-400">Integrations</span>
+        </nav>
+        <p class="mt-6 text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">POS integration</p>
+        <h1 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-[1.1]">Connect to the Clover MCP: <span class="text-gradient">Clover POS for AI Agents, ChatGPT, Claude and Grok</span></h1>
+        <p class="mt-5 text-lg text-gray-400 leading-relaxed">Customer-facing agents that know your Clover items and prices on every channel. Owner answers from your Clover sales data inside ChatGPT, Claude and Grok. One MCP connection.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-gray-500">
+          <span>By SuperStack OS Team</span><span aria-hidden="true">&bull;</span><time datetime="2026-12-16">Dec 16, 2026</time><span aria-hidden="true">&bull;</span><span>7 min read</span>
+        </div>
+        <div class="mt-7">
+          <a href="#guide" class="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-3 font-bold text-ink hover:brightness-110 transition">Get the free POS guide (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="article-cover" class="pb-4">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <img src="https://paymegpt.com/objects/generated-images/2/1797429347180-03224e4c6b339d72.jpg" alt="Connect to the Clover MCP: SuperStack OS and Clover logos, live menus for AI agents and sales answers for owners in ChatGPT, Claude and Grok" width="1536" height="864" class="w-full h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20">
+      </div>
+    </section>
+
+    <article data-section="article-body" class="pb-12 pt-6">
+      <div class="prose-ss mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <p><strong>You can now connect Clover to the SuperStack OS MCP.</strong> Your Clover POS plugs into the same MCP connector that already runs your agents, CRM, campaigns, voice and wallet passes. It takes a Merchant ID and a read-only token, not a development project.</p>
+        <p>It does two jobs at once. Your customer-facing AI agents answer with your real Clover items and listed prices, on phone calls, comments, DMs and the chat bubble on your website. And you, the owner operator, get to talk to your Clover data in plain English from ChatGPT, Claude, Grok and other MCP-compatible assistants.</p>
+        <h2>What is the Clover MCP?</h2>
+        <p>The Clover MCP is the Clover POS integration built into the SuperStack OS MCP connector. It gives your AI agents and your AI assistant read access to your Clover merchant inventory, listed prices, payment reports, busy hours and item quantities, one merchant per connection.</p>
+        <p>If you have been searching for a Clover MCP server, a way to connect Clover to ChatGPT or Claude, or an AI phone agent that knows your Clover menu, this is the one built for operators instead of developers.</p>
+        <h2>One Clover connection, two kinds of wins</h2>
+        <ul>
+<li><strong>Customer-facing agents</strong> answer menu and price questions on phone calls, comments, DMs and website chat bubbles, using what is actually in Clover.</li>
+<li><strong>Owner operators</strong> ask their own Clover data questions in ChatGPT, Claude, Grok and more, through the SuperStack OS MCP connector.</li>
+</ul>
+        <p>The two never mix. Connection settings, reports and contact lists belong to the authenticated owner. Public conversations cannot reach your sales reports.</p>
+        <h2>Customer-facing: AI agents that answer from Clover on calls, comments, DMs and chat</h2>
+        <figure class="not-prose" style="margin:1.4rem 0 1.8rem"><img src="https://paymegpt.com/objects/generated-images/2/1797427714846-6b2f11e9f9ef67e9.jpg" alt="SuperStack OS and Clover logos: customer-facing AI agents answer menu questions from Clover on phone calls, comments, DMs and website chat" width="1024" height="1024" loading="lazy" class="mx-auto w-full max-w-xl h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20"></figure>
+        <p>This is the part your guests feel. Instead of pasting a menu into a prompt and hoping it stays current, your agent reads the menu from Clover. One connection covers every place people ask:</p>
+        <ul>
+<li><strong>Phone calls.</strong> Your AI phone agent answers "what's on the menu tonight?" from your Clover inventory instead of a stale script.</li>
+<li><strong>Comments.</strong> Menu and price questions under your Facebook and Instagram posts get a real answer.</li>
+<li><strong>DMs.</strong> Messenger, Instagram and other DM channels pull the same Clover items and listed prices.</li>
+<li><strong>Website chat bubbles.</strong> The widget on your site answers from the merchant you connected.</li>
+</ul>
+        <div class="not-prose">
+<div class="ask"><span class="tag">Guest asks</span><p class="q">"What's on the menu tonight?"</p><p class="a">The agent loads your Clover merchant inventory and answers.</p></div>
+<div class="ask"><span class="tag">Guest asks</span><p class="q">"How much is the shrimp basket?"</p><p class="a">The agent replies with the listed price from Clover.</p></div>
+<div class="ask"><span class="tag">Guest asks</span><p class="q">"What did I order last time?"</p><p class="a">Only on verified SMS or WhatsApp, the agent can share that guest's own purchases from the latest saved report.</p></div>
+</div>
+        <div class="callout"><p><strong>Private stays private.</strong> Personal purchase history only unlocks for a verified identity on trusted SMS or WhatsApp. A typed email or phone number does not count, and it is never shared on public chat, comments or calls.</p></div>
+        <h2>Owner operators: talk to your Clover data in ChatGPT, Claude and Grok</h2>
+        <figure class="not-prose" style="margin:1.4rem 0 1.8rem"><img src="https://paymegpt.com/objects/generated-images/2/1797427740035-5f17f58f97f77dd5.jpg" alt="SuperStack OS and Clover logos: owner operators talk to Clover data through the SuperStack OS MCP connector in ChatGPT, Claude and Grok" width="1024" height="1024" loading="lazy" class="mx-auto w-full max-w-xl h-auto rounded-2xl border border-white/10 shadow-2xl shadow-brand-600/20"></figure>
+        <p>If your AI assistant is already connected to SuperStack OS, you are most of the way there. Clover runs through your existing main MCP connection, natively, in ChatGPT, Claude, Grok and other compatible assistants. No exports. No spreadsheet scavenger hunt. Just ask:</p>
+        <div class="not-prose">
+<div class="ask"><span class="tag">Owner asks</span><p class="q">"Which of my agents have Clover connected?"</p><p class="a">Discovery and connection status for every connected agent.</p></div>
+<div class="ask"><span class="tag">Owner asks</span><p class="q">"Give me a one-day Clover report and explain the currency and coverage."</p><p class="a">A fresh, dated report with fetched time and date range.</p></div>
+<div class="ask"><span class="tag">Owner asks</span><p class="q">"What were my busiest hours last week?"</p><p class="a">Hourly analysis of your payments across the dates you pick.</p></div>
+<div class="ask"><span class="tag">Owner asks</span><p class="q">"Which items sold the most?"</p><p class="a">Item quantities, ranked. Bottom rankings leave out items that were never ordered.</p></div>
+</div>
+        <p style="margin-top:1.4rem">Under the hood, the assistant uses the SuperStack OS revenue summary tool, which accepts Toast, Clover or Square. Discovery never bypasses ownership or location scope, so you only ever see the restaurants you are authorized for.</p>
+        <h2>What the Clover MCP can read</h2>
+        <ul>
+<li><strong>Menu:</strong> your Clover merchant inventory and listed prices.</li>
+<li><strong>Payment reports:</strong> 1 to 31 UTC dates per request, anywhere in the last 90 dates.</li>
+<li><strong>Payments:</strong> gross successful payments before refunds, with tips shown separately. That is gross, not net revenue.</li>
+<li><strong>Busy hours:</strong> hourly analysis so you can staff the rush.</li>
+<li><strong>Item analysis:</strong> item quantities, up to 250 orders per request.</li>
+<li><strong>Customers:</strong> a bounded Clover customer list can be imported as contacts, tagged with Clover as the source.</li>
+<li><strong>Scheduled sync (optional):</strong> every six hours over a rolling 30 UTC dates.</li>
+</ul>
+        <p>Each agent gets five permissions you control: menu, personal history, sales reports, hourly analysis and item analysis. Reporting has to be on for hourly or item analysis to work.</p>
+        <h2>Clover contacts land quietly</h2>
+        <p>When you opt in to contact importing, Clover customers come into SuperStack OS tagged with Clover as the source. Email and SMS marketing stay off for those contacts and no new-contact automations fire. You decide what happens next.</p>
+        <p>Purchase history on Clover reflects the latest saved report, not a lifetime ledger, so refresh your reports to keep it current.</p>
+        <h2>How to connect Clover to your AI agents</h2>
+        <p>Start with one restaurant and one agent. Prove it works, then expand.</p>
+        <ol>
+<li><strong>Have your Clover details ready:</strong> your 13-character Merchant ID and a read-only API token.</li>
+<li><strong>Open the connection:</strong> go to Settings, Integrations for an account connection, or Agents, Edit agent, Point of Sale to connect one agent.</li>
+<li><strong>Choose Clover</strong> as the active provider for that agent. Each agent runs one POS provider at a time, and each connection covers one merchant.</li>
+<li><strong>Test it:</strong> test the connection, load the menu and fetch a small dated report.</li>
+<li><strong>Save the agent permissions:</strong> menu, personal history, sales reports, hourly analysis and item analysis.</li>
+<li><strong>Ask from your AI assistant.</strong> Your existing SuperStack OS MCP connection in ChatGPT, Claude or Grok already has access.</li>
+</ol>
+        <p>Scheduled sync and contact importing are separate opt-in settings. Manual reads work with sync off.</p>
+      </div>
+    </article>
+
+    <section id="guide" data-section="guide" class="relative py-6 scroll-mt-24">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl p-[1px] bg-gradient-to-r from-brand-500 via-volt-400 to-brand-500">
+          <div class="rounded-3xl bg-ink-900 grid-bg p-6 sm:p-10 text-center">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">Free guide</p>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-black tracking-tight text-white">The SuperStack OS <span class="text-gradient">Point of Sale Guide</span></h2>
+            <p class="mt-3 text-gray-400 leading-relaxed max-w-2xl mx-auto">The full customer guide for Toast, Clover and Square: setup, a side-by-side provider comparison, access and privacy, financial definitions, coverage limits, use cases and how to switch or disconnect.</p>
+            <a href="https://paymegpt.com/objects/quick-uploads/2/bcc5dfab07f63bcf.pdf" target="_blank" rel="noopener" class="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-7 py-4 text-base font-bold text-ink hover:brightness-110 transition">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+              Download the POS guide (PDF)
+            </a>
+            <p class="mt-3 text-xs text-gray-500">No form. Just the guide.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article data-section="article-body-2" class="pb-16 pt-6">
+      <div class="prose-ss mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <h2>Know the limits before you rely on it</h2>
+        <p>Big energy, no made-up capabilities. Here is exactly where the edges are:</p>
+        <ul>
+<li><strong>Read-only.</strong> The Clover MCP does not place, change, cancel or refund orders, and it never writes back to Clover.</li>
+<li><strong>Menus are informational.</strong> They are not checkout quotes, and they do not guarantee availability, ingredients or allergen safety.</li>
+<li><strong>Gross is not net.</strong> Clover reports show gross successful payments before refunds.</li>
+<li><strong>Reports have a ceiling.</strong> Collections cap at 10,000 records, and saved history expires after 31 days without a refresh.</li>
+<li><strong>A failed read is not zero sales.</strong> Check fetched time, date range and currency before you decide anything.</li>
+</ul>
+        <p>Switching an agent to a different POS provider asks for confirmation, stops the old provider's access and scheduled work, and keeps your existing CRM contacts and purchase records. The <a href="#guide">free POS guide</a> covers switching and disconnecting in full.</p>
+        <h2>White label partners: sell it under your own brand</h2>
+        <p>If you run your own branded platform on SuperStack OS, "does it work with our POS?" now has a yes for Clover. Connect each client agent to its own restaurant, keep every client's data separate, and package menu-aware phone, chat and DM agents with owner reporting through your own branded MCP connector.</p>
+        <p>New to the model? Read about the <a href="/blog/white-label-mcp-connector/">white label MCP connector</a> and the <a href="/blog/white-label-ai-platform-for-agencies/">white label AI platform for agencies</a>.</p>
+        <h2>On a different POS?</h2>
+        <p>SuperStack OS has three POS integrations in its MCP today. Each agent picks one active provider:</p>
+        <ul>
+<li><a href="/blog/toast-mcp/">Introducing the Toast MCP</a></li>
+<li><a href="/blog/square-mcp/">MCP for Square</a></li>
+</ul>
+        <h2>Frequently asked questions</h2>
+        <div class="space-y-3 not-prose">
+<details class="glass rounded-xl"><summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">What is the Clover MCP? <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><p class="px-5 pb-5 text-gray-400 leading-relaxed">The Clover MCP is the Clover POS integration built into the SuperStack OS MCP connector. It gives AI agents and AI assistants like ChatGPT, Claude and Grok read access to your Clover inventory, listed prices and payment reports.</p></details>
+<details class="glass rounded-xl"><summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">How do I connect Clover to ChatGPT, Claude or Grok? <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><p class="px-5 pb-5 text-gray-400 leading-relaxed">Connect Clover inside SuperStack OS with your 13-character Merchant ID and a read-only API token. Your existing SuperStack OS MCP connection in ChatGPT, Claude or Grok can then pull Clover reports for the merchants you own.</p></details>
+<details class="glass rounded-xl"><summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Can an AI phone agent answer Clover menu questions? <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><p class="px-5 pb-5 text-gray-400 leading-relaxed">Yes. Customer-facing SuperStack OS agents can answer with your Clover items and listed prices on phone calls, comments, DMs and website chat.</p></details>
+<details class="glass rounded-xl"><summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Do I need a separate Clover connector in my AI assistant? <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><p class="px-5 pb-5 text-gray-400 leading-relaxed">No. Clover runs through your existing SuperStack OS MCP connection. There is no second connector to manage.</p></details>
+<details class="glass rounded-xl"><summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Can customers see my Clover sales reports? <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><p class="px-5 pb-5 text-gray-400 leading-relaxed">No. Reports, connection settings and contact lists belong to the authenticated owner. Public conversations cannot access restaurant-wide sales reports.</p></details>
+<details class="glass rounded-xl"><summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-white">Can the Clover MCP place or refund orders? <svg class="faq-chevron h-5 w-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></summary><p class="px-5 pb-5 text-gray-400 leading-relaxed">No. The integration is read-only with respect to Clover.</p></details>
+</div>
+        <p class="mt-8" style="font-size:.85rem;color:#6b7280">Toast, Clover, Square, ChatGPT, Claude and Grok are trademarks of their respective owners. No certification, sponsorship or endorsement is implied. Capabilities reflect the SuperStack OS Point of Sale guide dated December 12, 2026.</p>
+      </div>
+    </article>
+
+    <section data-section="article-cta" class="relative pb-16">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl p-[1px] bg-gradient-to-r from-brand-500 via-volt-400 to-brand-500">
+          <div class="rounded-3xl bg-ink-900 grid-bg px-6 py-10 sm:px-10 text-center">
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-white">Put your Clover data <span class="text-gradient">to work.</span></h2>
+            <p class="mt-3 text-gray-400">Connect Clover to your agents and your AI assistant from one SuperStack OS account.</p>
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <a href="https://platform.superstackos.com/auth" class="cta-primary w-full sm:w-auto inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-volt-400 px-6 py-3 font-bold text-ink hover:brightness-110 transition">Start running on SuperStack OS</a>
+              <a href="/contact/" class="cta-secondary w-full sm:w-auto inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-6 py-3 font-semibold text-white hover:bg-white/10 transition">Talk to us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="related" class="border-t border-white/5 bg-ink-900/60 py-14">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-xl font-bold text-white">Keep reading</h2>
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <a href="/blog/toast-mcp/" class="glass block rounded-2xl p-6">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">POS integration</p>
+            <p class="mt-2 text-lg font-bold text-white">Introducing the Toast MCP: Toast POS for AI Agents</p>
+          </a>
+          <a href="/blog/square-mcp/" class="glass block rounded-2xl p-6">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-volt-300">POS integration</p>
+            <p class="mt-2 text-lg font-bold text-white">MCP for Square: Square POS for AI Agents</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (identical on every page) ===== -->
+  <footer data-section="footer" class="footer-section border-t border-white/5 bg-ink-900 py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+        <div class="md:col-span-2">
+          <a href="/" class="flex items-center gap-2.5 font-extrabold tracking-tight text-white">
+            <img src="https://paymegpt.com/objects/quick-uploads/2/d13163889f1ec1fb.png" alt="SuperStack OS" class="h-8 w-8">
+            <span>SuperStack <span class="text-brand-400">OS</span></span>
+          </a>
+          <p class="mt-4 text-sm text-gray-400 max-w-sm leading-relaxed">The all-in-one AI business operating system. AI agents, automation, CRM, marketing, sales, e-commerce, voice, loyalty and content, connected through native MCP.</p>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-white">Platform</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-400">
+            <li><a href="/#features" class="hover:text-white transition">Features</a></li>
+            <li><a href="/#how-it-works" class="hover:text-white transition">MCP connectivity</a></li>
+            <li><a href="/#pricing" class="hover:text-white transition">Pricing</a></li>
+            <li><a href="/shop/" class="hover:text-white transition">Shop</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold text-white">Company</h3>
+          <ul class="mt-4 space-y-2 text-sm text-gray-400">
+            <li><a href="/team/" class="hover:text-white transition">Team</a></li>
+            <li><a href="/blog/" class="hover:text-white transition">Blog</a></li>
+            <li><a href="/contact/" class="hover:text-white transition">Contact</a></li>
+            <li><a href="/#testimonials" class="hover:text-white transition">Customers</a></li>
+            <li><a href="/#faq" class="hover:text-white transition">FAQ</a></li>
+            <li><a href="mailto:admin@SuperStackOS.com" class="hover:text-white transition">Email us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+        <p>&copy; 2026 SuperStack OS. All rights reserved.</p>
+        <p>Built for operators who'd rather run a business than run software.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>;(function(){var b=document.getElementById('nav-toggle'),m=document.getElementById('mobile-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');});});})();</script>
+</body>
+</html>
