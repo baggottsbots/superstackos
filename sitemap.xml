@@ -1,23 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-16T13:59:03.690Z</lastmod>
+    <loc>https://superstackos.com/blog/toast-mcp/</loc>
+    <lastmod>2026-12-16T14:12:05.165Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/blog/square-mcp/</loc>
-    <lastmod>2026-12-16T13:58:51.990Z</lastmod>
+    <lastmod>2026-12-16T14:11:53.238Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/blog/clover-mcp/</loc>
-    <lastmod>2026-12-16T13:58:35.984Z</lastmod>
+    <lastmod>2026-12-16T14:11:51.996Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/blog/toast-mcp/</loc>
-    <lastmod>2026-12-16T13:58:20.197Z</lastmod>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-16T14:11:02.563Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/</loc>
+    <lastmod>2026-12-16T14:10:01.605Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -28,11 +33,6 @@
   <url>
     <loc>https://superstackos.com/contact/</loc>
     <lastmod>2026-12-16T06:08:17.455Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/</loc>
-    <lastmod>2026-12-15T18:00:36.307Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
