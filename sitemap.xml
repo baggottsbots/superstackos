@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-16T13:59:03.690Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/blog/square-mcp/</loc>
     <lastmod>2026-12-16T13:58:51.990Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -13,11 +18,6 @@
   <url>
     <loc>https://superstackos.com/blog/toast-mcp/</loc>
     <lastmod>2026-12-16T13:58:20.197Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-16T13:56:47.055Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
