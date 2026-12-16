@@ -1,13 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://superstackos.com/</loc>
-    <lastmod>2026-12-15T18:00:22.683Z</lastmod>
+    <loc>https://superstackos.com/blog/toast-mcp/</loc>
+    <lastmod>2026-12-16T13:58:20.197Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-16T13:56:47.055Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
+    <lastmod>2026-12-16T13:43:14.363Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/contact/</loc>
-    <lastmod>2026-12-14T19:04:20.621Z</lastmod>
+    <lastmod>2026-12-16T06:08:17.455Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/</loc>
+    <lastmod>2026-12-15T18:00:36.307Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -53,11 +68,6 @@
   <url>
     <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
     <lastmod>2026-12-08T05:59:39.795Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-07T21:04:51.417Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -298,11 +308,6 @@
   <url>
     <loc>https://superstackos.com/blog/land-clearing-business-ai-agents-custom-apps/</loc>
     <lastmod>2026-12-07T05:36:34.886Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
-    <lastmod>2026-12-07T05:36:22.090Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
