@@ -1,353 +1,353 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-16T14:14:44.027Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/square-mcp/</loc>
-    <lastmod>2026-12-16T14:12:53.436Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/clover-mcp/</loc>
-    <lastmod>2026-12-16T14:12:29.262Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/toast-mcp/</loc>
-    <lastmod>2026-12-16T14:12:05.165Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://superstackos.com/</loc>
-    <lastmod>2026-12-16T14:10:01.605Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
-    <lastmod>2026-12-16T13:43:14.363Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/contact/</loc>
-    <lastmod>2026-12-16T06:08:17.455Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/ryan-baggott/</loc>
-    <lastmod>2026-12-14T06:22:44.761Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/</loc>
-    <lastmod>2026-12-12T13:10:50.896Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/wendy-molinares/</loc>
-    <lastmod>2026-12-12T13:10:50.052Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/asta-sonner/</loc>
-    <lastmod>2026-12-12T13:10:48.375Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/jetsury-padilla/</loc>
-    <lastmod>2026-12-12T13:10:47.068Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/team/bright-aniekan/</loc>
-    <lastmod>2026-12-12T13:10:45.843Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/cyber-week/</loc>
-    <lastmod>2026-12-09T14:34:58.699Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/simvoly-alternative/</loc>
-    <lastmod>2026-12-08T14:15:22.028Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
-    <lastmod>2026-12-08T05:59:39.795Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/passcreator-alternative/</loc>
-    <lastmod>2026-12-07T05:47:12.724Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/walletpassbuilder-alternative/</loc>
-    <lastmod>2026-12-07T05:47:02.462Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/passentry-alternative/</loc>
-    <lastmod>2026-12-07T05:46:46.538Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/monday-alternative/</loc>
-    <lastmod>2026-12-07T05:46:37.045Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/trello-alternative/</loc>
-    <lastmod>2026-12-07T05:46:24.962Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/best-ai-business-platforms/</loc>
-    <lastmod>2026-12-07T05:46:13.300Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/best-gohighlevel-alternatives/</loc>
-    <lastmod>2026-12-07T05:46:01.743Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/best-manychat-alternatives/</loc>
-    <lastmod>2026-12-07T05:45:51.621Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/best-n8n-alternatives/</loc>
-    <lastmod>2026-12-07T05:45:39.419Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/best-mcp-business-platforms/</loc>
-    <lastmod>2026-12-07T05:45:23.511Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/n8n-vs-zapier-vs-make/</loc>
-    <lastmod>2026-12-07T05:45:13.673Z</lastmod>
+    <lastmod>2026-12-17T04:42:32.645Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/beacons-alternative/</loc>
-    <lastmod>2026-12-07T05:45:04.118Z</lastmod>
+    <lastmod>2026-12-17T04:40:49.981Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/linktree-alternative/</loc>
-    <lastmod>2026-12-07T05:44:54.698Z</lastmod>
+    <loc>https://superstackos.com/compare/n8n-vs-zapier-vs-make/</loc>
+    <lastmod>2026-12-17T04:40:27.264Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/calendly-alternative/</loc>
-    <lastmod>2026-12-07T05:44:44.915Z</lastmod>
+    <loc>https://superstackos.com/compare/best-mcp-business-platforms/</loc>
+    <lastmod>2026-12-17T04:40:26.269Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/typeform-alternative/</loc>
-    <lastmod>2026-12-07T05:44:35.619Z</lastmod>
+    <loc>https://superstackos.com/compare/best-n8n-alternatives/</loc>
+    <lastmod>2026-12-17T04:40:10.214Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/tally-alternative/</loc>
-    <lastmod>2026-12-07T05:44:15.301Z</lastmod>
+    <loc>https://superstackos.com/compare/best-manychat-alternatives/</loc>
+    <lastmod>2026-12-17T04:39:51.604Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/jotform-alternative/</loc>
-    <lastmod>2026-12-07T05:44:05.680Z</lastmod>
+    <loc>https://superstackos.com/compare/best-gohighlevel-alternatives/</loc>
+    <lastmod>2026-12-17T04:39:50.948Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/wix-alternative/</loc>
-    <lastmod>2026-12-07T05:43:55.127Z</lastmod>
+    <loc>https://superstackos.com/compare/best-ai-business-platforms/</loc>
+    <lastmod>2026-12-17T04:39:30.506Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/squarespace-alternative/</loc>
-    <lastmod>2026-12-07T05:43:43.548Z</lastmod>
+    <loc>https://superstackos.com/compare/trello-alternative/</loc>
+    <lastmod>2026-12-17T04:39:29.690Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/webflow-alternative/</loc>
-    <lastmod>2026-12-07T05:43:33.626Z</lastmod>
+    <loc>https://superstackos.com/compare/monday-alternative/</loc>
+    <lastmod>2026-12-17T04:39:09.002Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/wordpress-alternative/</loc>
-    <lastmod>2026-12-07T05:43:15.756Z</lastmod>
+    <loc>https://superstackos.com/compare/passentry-alternative/</loc>
+    <lastmod>2026-12-17T04:39:08.490Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/later-alternative/</loc>
-    <lastmod>2026-12-07T05:43:05.954Z</lastmod>
+    <loc>https://superstackos.com/compare/walletpassbuilder-alternative/</loc>
+    <lastmod>2026-12-17T04:39:07.813Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/buffer-alternative/</loc>
-    <lastmod>2026-12-07T05:42:51.697Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/hootsuite-alternative/</loc>
-    <lastmod>2026-12-07T05:42:42.328Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/activecampaign-alternative/</loc>
-    <lastmod>2026-12-07T05:42:25.771Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/klaviyo-alternative/</loc>
-    <lastmod>2026-12-07T05:42:15.979Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/constant-contact-alternative/</loc>
-    <lastmod>2026-12-07T05:42:06.530Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/mailchimp-alternative/</loc>
-    <lastmod>2026-12-07T05:41:42.948Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/kajabi-alternative/</loc>
-    <lastmod>2026-12-07T05:41:22.558Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/systeme-io-alternative/</loc>
-    <lastmod>2026-12-07T05:40:59.880Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/clickfunnels-alternative/</loc>
-    <lastmod>2026-12-07T05:40:46.575Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
-    <lastmod>2026-12-07T05:40:28.190Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/gohighlevel-alternative/</loc>
-    <lastmod>2026-12-07T05:39:53.561Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/synthflow-alternative/</loc>
-    <lastmod>2026-12-07T05:39:44.253Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/bland-ai-alternative/</loc>
-    <lastmod>2026-12-07T05:39:34.385Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/vapi-alternative/</loc>
-    <lastmod>2026-12-07T05:39:24.035Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/retell-ai-alternative/</loc>
-    <lastmod>2026-12-07T05:39:02.533Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/closebot-alternative/</loc>
-    <lastmod>2026-12-07T05:38:53.458Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/voiceflow-alternative/</loc>
-    <lastmod>2026-12-07T05:38:37.158Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/botpress-alternative/</loc>
-    <lastmod>2026-12-07T05:38:21.822Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/chatfuel-alternative/</loc>
-    <lastmod>2026-12-07T05:38:12.398Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/compare/manychat-alternative/</loc>
-    <lastmod>2026-12-07T05:38:01.492Z</lastmod>
+    <loc>https://superstackos.com/compare/passcreator-alternative/</loc>
+    <lastmod>2026-12-17T04:39:05.902Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/lindy-alternative/</loc>
-    <lastmod>2026-12-07T05:37:45.090Z</lastmod>
+    <lastmod>2026-12-17T04:33:07.987Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/make-alternative/</loc>
-    <lastmod>2026-12-07T05:37:35.638Z</lastmod>
+    <lastmod>2026-12-17T04:33:07.375Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/zapier-alternative/</loc>
-    <lastmod>2026-12-07T05:37:18.570Z</lastmod>
+    <lastmod>2026-12-17T04:32:38.030Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/n8n-alternative/</loc>
-    <lastmod>2026-12-07T05:37:03.024Z</lastmod>
+    <loc>https://superstackos.com/compare/synthflow-alternative/</loc>
+    <lastmod>2026-12-17T04:25:59.522Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/blog/12-websites-in-10-days-ai-agents-mcp/</loc>
-    <lastmod>2026-12-07T05:36:45.074Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/land-clearing-business-ai-agents-custom-apps/</loc>
-    <lastmod>2026-12-07T05:36:34.886Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/shop/</loc>
-    <lastmod>2026-12-07T05:34:54.706Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/replace-saas-stack-ai-business-operating-system/</loc>
-    <lastmod>2026-12-07T05:34:44.504Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/what-is-mcp-for-business/</loc>
-    <lastmod>2026-12-07T05:34:27.995Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/white-label-ai-platform-for-agencies/</loc>
-    <lastmod>2026-12-07T05:34:17.467Z</lastmod>
+    <lastmod>2026-12-17T04:25:59.493Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/blog/white-label-mcp-connector/</loc>
-    <lastmod>2026-12-07T05:33:59.669Z</lastmod>
+    <lastmod>2026-12-17T04:25:59.478Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/voiceflow-alternative/</loc>
+    <lastmod>2026-12-17T04:25:59.405Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/bland-ai-alternative/</loc>
+    <lastmod>2026-12-17T04:25:59.404Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/clickfunnels-alternative/</loc>
+    <lastmod>2026-12-17T04:25:59.403Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/buffer-alternative/</loc>
+    <lastmod>2026-12-17T04:25:59.402Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/klaviyo-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.999Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/retell-ai-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.999Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://superstackos.com/compare/</loc>
-    <lastmod>2026-12-07T05:33:06.812Z</lastmod>
+    <lastmod>2026-12-17T04:25:58.648Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/wix-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.646Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/hootsuite-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.523Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/what-is-mcp-for-business/</loc>
+    <lastmod>2026-12-17T04:25:58.519Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/wordpress-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.347Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/toast-mcp/</loc>
+    <lastmod>2026-12-17T04:25:58.347Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/hubspot-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.347Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/land-clearing-business-ai-agents-custom-apps/</loc>
+    <lastmod>2026-12-17T04:25:58.346Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/mailchimp-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.345Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/squarespace-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.344Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/activecampaign-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.344Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/manychat-alternative/</loc>
+    <lastmod>2026-12-17T04:25:58.343Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/cyber-week/</loc>
+    <lastmod>2026-12-17T04:25:57.879Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/bright-aniekan/</loc>
+    <lastmod>2026-12-17T04:25:57.878Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/replace-saas-stack-ai-business-operating-system/</loc>
+    <lastmod>2026-12-17T04:25:57.878Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/botpress-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.783Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/vapi-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.778Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/systeme-io-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.777Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/shop/</loc>
+    <lastmod>2026-12-17T04:25:57.776Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/gohighlevel-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.774Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/closebot-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.769Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/chatfuel-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.584Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/kajabi-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.581Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/typeform-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.579Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
+    <lastmod>2026-12-17T04:25:57.576Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/calendly-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.576Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/wendy-molinares/</loc>
+    <lastmod>2026-12-17T04:25:57.575Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/tally-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.542Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/n8n-alternative/</loc>
+    <lastmod>2026-12-17T04:25:57.538Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/later-alternative/</loc>
+    <lastmod>2026-12-17T04:25:56.765Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/webflow-alternative/</loc>
+    <lastmod>2026-12-17T04:25:56.743Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/constant-contact-alternative/</loc>
+    <lastmod>2026-12-17T04:25:56.735Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-17T04:25:56.734Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/white-label-ai-platform-for-agencies/</loc>
+    <lastmod>2026-12-17T04:25:56.733Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/linktree-alternative/</loc>
+    <lastmod>2026-12-17T04:25:56.644Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/jotform-alternative/</loc>
+    <lastmod>2026-12-17T04:25:56.623Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/contact/</loc>
+    <lastmod>2026-12-17T04:25:56.585Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/square-mcp/</loc>
+    <lastmod>2026-12-17T04:25:56.447Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/ryan-baggott/</loc>
+    <lastmod>2026-12-17T04:25:56.417Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/superstack-os-toast-integration/</loc>
+    <lastmod>2026-12-17T04:25:56.413Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/asta-sonner/</loc>
+    <lastmod>2026-12-17T04:25:56.374Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/compare/simvoly-alternative/</loc>
+    <lastmod>2026-12-17T04:25:56.002Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/jetsury-padilla/</loc>
+    <lastmod>2026-12-17T04:25:56.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/blog/clover-mcp/</loc>
+    <lastmod>2026-12-17T04:25:55.997Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://superstackos.com/team/</loc>
+    <lastmod>2026-12-17T04:25:55.793Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
