@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://superstackos.com/blog/</loc>
+    <lastmod>2026-12-31T19:07:32.136Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://superstackos.com/blog/beaufort-county-gop-website-publishing/</loc>
     <lastmod>2026-12-31T19:06:43.410Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -161,12 +166,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/klaviyo-alternative/</loc>
+    <loc>https://superstackos.com/compare/retell-ai-alternative/</loc>
     <lastmod>2026-12-17T04:25:58.999Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/retell-ai-alternative/</loc>
+    <loc>https://superstackos.com/compare/klaviyo-alternative/</loc>
     <lastmod>2026-12-17T04:25:58.999Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -281,12 +286,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/compare/calendly-alternative/</loc>
+    <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
     <lastmod>2026-12-17T04:25:57.576Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://superstackos.com/blog/simvoly-ai-vs-superstack-os-mcp/</loc>
+    <loc>https://superstackos.com/compare/calendly-alternative/</loc>
     <lastmod>2026-12-17T04:25:57.576Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -313,11 +318,6 @@
   <url>
     <loc>https://superstackos.com/compare/constant-contact-alternative/</loc>
     <lastmod>2026-12-17T04:25:56.735Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://superstackos.com/blog/</loc>
-    <lastmod>2026-12-17T04:25:56.734Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
